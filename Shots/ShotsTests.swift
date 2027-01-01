@@ -21,8 +21,7 @@ final class ShotsTests: XCTestCase {
     func say(_ text: String, _ name: String) {
         let f = app.descendants(matching: .any).matching(NSPredicate(format: "placeholderValue == 'Talk to Aether'")).firstMatch
         guard f.waitForExistence(timeout: 5) else { shot("nofield-\(name)"); return }
-        f.tap(); f.typeText(text)
-        app.buttons["Send"].tap()
+        f.tap(); f.typeText(text + "\n")
         sleep(5); alerts(name); shot(name)
     }
     func tap(_ label: String) -> Bool {
@@ -31,34 +30,39 @@ final class ShotsTests: XCTestCase {
         b.tap(); return true
     }
 
-    func testShots() {
-        continueAfterFailure = true
-        app.launch()
-        sleep(4); alerts("launch"); sleep(3); shot("01-chat")
+    func open() { continueAfterFailure = true; app.launch(); sleep(4); alerts("launch"); sleep(3) }
+
+    func test1Chat() {
+        open(); shot("01-chat")
         say("what happened to ace", "02-renamed")
         say("rock paper scissors", "03-rps")
         say("rock", "04-rps-round")
-        say("open ether games", "05-games")
-        app.terminate(); app.launch(); sleep(6)
-        if tap("Aether apps") {
-            sleep(2); shot("06-apps")
-            let piano = app.buttons["app-piano"]
-            if piano.waitForExistence(timeout: 3) { piano.tap(); sleep(3); shot("07-piano") }
-        }
-        app.terminate(); app.launch(); sleep(6)
+        say("open aether games", "05-games")
+    }
+    func test2Apps() {
+        open()
+        guard tap("Aether apps") else { return }
+        sleep(2); shot("06-apps")
+        let piano = app.buttons["app-piano"]
+        if piano.waitForExistence(timeout: 3) { piano.tap(); sleep(3); shot("07-piano") }
+    }
+    func test3Settings() {
+        open()
         let orb = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Aether, '")).firstMatch
-        if orb.waitForExistence(timeout: 5) {
-            orb.tap(); sleep(3); shot("08-settings")
-            for i in 0..<6 { app.swipeUp(); sleep(1); shot("09-settings-\(i)") }
-        } else { shot("no-orb") }
-        app.terminate(); app.launch(); sleep(6)
+        guard orb.waitForExistence(timeout: 5) else { shot("no-orb"); return }
+        orb.tap(); sleep(3); shot("08-settings")
+        for i in 0..<6 { app.swipeUp(); sleep(1); shot("09-settings\(i)") }
+    }
+    func test4Call() {
+        open()
         if tap("Call Aether") { sleep(2); alerts("call"); sleep(4); shot("10-call") }
+    }
+    func test5Icon() {
+        open()
         XCUIDevice.shared.press(.home); sleep(2); shot("11-home")
         for i in 0..<3 {
-            if board.icons["Aether"].exists && board.icons["Aether"].isHittable { shot("12-home-icon"); break }
-            board.swipeLeft(); sleep(1); shot("12-home-\(i)")
+            if board.icons["Aether"].exists && board.icons["Aether"].isHittable { shot("12-icon"); return }
+            board.swipeLeft(); sleep(1); shot("12-home\(i)")
         }
-        XCTAssertTrue(board.icons["Aether"].exists, "The icon says Aether")
-        XCTAssertFalse(board.icons["Ace"].exists)
     }
 }

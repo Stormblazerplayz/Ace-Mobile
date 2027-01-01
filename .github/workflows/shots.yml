@@ -25,6 +25,7 @@ jobs:
                       k = (v, "SE" in d["name"] or "mini" in d["name"] or "16e" in d["name"] or "17e" in d["name"], d["name"])
                       if best is None or k > best[0]: best = (k, d["udid"], d["name"])
           print(best[1]); print(best[2], file=sys.stderr)')
+          xcrun simctl bootstatus "$DEST" -b > /dev/null
           xcodebuild test -project Aether.xcodeproj -scheme Shots -destination "id=$DEST" -resultBundlePath "$RUNNER_TEMP/r.xcresult" \
             CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=61 2>&1 | tee "$RUNNER_TEMP/log.txt" | grep -E 'error:|Failure|failed|passed|t = .*(Tap|Type|Find).*' | cut -c1-240
       - if: always()
