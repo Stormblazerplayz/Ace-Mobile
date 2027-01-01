@@ -1,7 +1,7 @@
 """Shared helpers for the geo_* generators in this folder.
 
 Each generator builds entries with Writer.add() and saves them with Writer.save(). The writer drops any
-wording that is already used anywhere else in the knowledge pack or in Ace/Resources/qa_bank.json (same
+wording that is already used anywhere else in the knowledge pack or in Aether/Resources/qa_bank.json (same
 normalized text or same set of important words, the same test check_data.py uses), and drops an entry
 when fewer than two wordings are left. That keeps generated files clean when hand-written files change.
 """
@@ -81,7 +81,7 @@ class Writer:
         self._load()
 
     def _load(self):
-        core = os.path.join(ROOT, "Ace", "Resources", "qa_bank.json")
+        core = os.path.join(ROOT, "Aether", "Resources", "qa_bank.json")
         if os.path.exists(core):
             for e in json.load(open(core, encoding="utf-8"))["entries"]:
                 for q in e["q"]:

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Syntax-checks Ace's built-in C++ programs and Arduino sketches.
+# Syntax-checks Aether's built-in C++ programs and Arduino sketches.
 # Run from the repo root: bash tools/scripts/check_cpp.sh
 # Unreal Engine files are skipped (they need the Unreal build tools).
 set -euo pipefail

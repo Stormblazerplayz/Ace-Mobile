@@ -1,4 +1,4 @@
-# More Python how-tos and concepts, written by hand for Ace.
+# More Python how-tos and concepts, written by hand for Aether.
 # tag: coding.python.howto
 how do i make a text adventure in python | text based game python | choose your own adventure python => Store rooms in a dict like `rooms = {"hall": {"north": "kitchen"}}`, keep the player's room in a variable, and loop: print the room, read a command with input(), and move if the exit exists.
 how do i make a to do list app in python | todo list python | simple task list program => Keep tasks in a list, loop a menu with input() for add, show and remove, and save the list to a JSON file so it is still there next time.

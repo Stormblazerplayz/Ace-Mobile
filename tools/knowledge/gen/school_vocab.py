@@ -26,7 +26,7 @@ How words are picked
   - base forms only (WordNet's morphy gives the word back), lowercase lemma, no proper nouns
   - no rude, adult, slur or slang words (blocklist plus WordNet usage domains and gloss checks)
   - the most common sense: the WordNet synset with the highest tagged count for that word
-  - any wording already used elsewhere in the knowledge pack (or Ace's core bank) is dropped
+  - any wording already used elsewhere in the knowledge pack (or Aether's core bank) is dropped
 """
 import glob
 import os

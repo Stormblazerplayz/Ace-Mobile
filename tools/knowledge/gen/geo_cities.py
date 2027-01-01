@@ -2,7 +2,7 @@
 """Generates Q&A about major world cities: data/geo/gen_cities.txt
 
 Source: hand-written table below from general knowledge, checked against standard references.
-Country capitals already have "what country is X in" questions in Ace's older bank, so for capitals
+Country capitals already have "what country is X in" questions in Aether's older bank, so for capitals
 only the "known for" question is added.
 
 Run from the repo root:  python3 tools/knowledge/gen/geo_cities.py

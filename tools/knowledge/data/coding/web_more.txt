@@ -1,4 +1,4 @@
-# More web: JavaScript how-tos, CSS layout tricks, JSON and Electron details, written by hand for Ace.
+# More web: JavaScript how-tos, CSS layout tricks, JSON and Electron details, written by hand for Aether.
 # tag: coding.web.more
 how do i add an item to an array in javascript | push javascript | append to array js => `arr.push(x)` adds to the end and `arr.unshift(x)` adds to the start. Both change the array in place.
 how do i remove an item from an array in javascript | splice javascript | delete from array js => `arr.splice(index, 1)` removes one item at that index. To remove by value, use `arr.filter(function (x) { return x !== value; })` to make a new array.

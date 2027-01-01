@@ -1,4 +1,4 @@
-# Xcode, TestFlight and the App Store, written by hand for Ace.
+# Xcode, TestFlight and the App Store, written by hand for Aether.
 # tag: coding.xcode
 what is xcode | what is xcode used for | do i need xcode => Xcode is Apple's free app for building apps for iPhone, iPad, Mac, Watch, TV and Vision Pro. It has the code editor, SwiftUI previews, simulators, debugger and tools to upload to the App Store. It only runs on a Mac.
 how do i get xcode | download xcode | install xcode => Download Xcode free from the Mac App Store, or from developer.apple.com for beta versions. It is big, so make sure you have plenty of free disk space.

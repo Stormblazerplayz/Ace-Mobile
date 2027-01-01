@@ -1,4 +1,4 @@
-# More C++ how-tos, pitfalls and ideas, written by hand for Ace.
+# More C++ how-tos, pitfalls and ideas, written by hand for Aether.
 # tag: coding.cpp.howto
 how do i reverse a string in c++ | reverse text c++ | flip a string c++ => `std::reverse(s.begin(), s.end());` from `<algorithm>` reverses it in place. Or make a reversed copy with `std::string r(s.rbegin(), s.rend());`.
 how do i split a string in c++ | split by comma c++ | string split c++ => C++ has no built-in split. Put the text in a `std::stringstream` and call `std::getline(ss, part, ',')` in a loop to get each piece.

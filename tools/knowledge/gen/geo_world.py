@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates world facts Q&A for Ace: data/geo/gen_world_*.txt
+"""Generates world facts Q&A for Aether: data/geo/gen_world_*.txt
 
   - hemispheres for every country (mledoze countries.json centre points, ODbL 1.0, plus a hand list of
     countries that cross the equator, the prime meridian or the 180th meridian)

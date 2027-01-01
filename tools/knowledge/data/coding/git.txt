@@ -1,4 +1,4 @@
-# Git and GitHub, written by hand for Ace.
+# Git and GitHub, written by hand for Aether.
 # tag: coding.git
 what is git used for | git explained => Git is a version control system: it saves snapshots (commits) of your project so you can see history, undo mistakes, try ideas on branches and work with others.
 github vs git | what is github used for => Git is the tool on your computer. GitHub is a website that hosts Git repositories online, with pull requests, issues, Actions and Pages for working with others.

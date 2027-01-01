@@ -1,4 +1,4 @@
-# Python how-tos for everyday coding tasks, written by hand for Ace.
+# Python how-tos for everyday coding tasks, written by hand for Aether.
 # tag: coding.python.tasks
 how do i find the smallest number in a list python | min of list python | lowest value python => `min(numbers)` gives the smallest and `max(numbers)` the largest. Pass `default=0` so an empty list does not raise an error.
 how do i find the position of the biggest number python | index of max python | argmax list python => `numbers.index(max(numbers))` gives the index of the largest value (the first one if there are ties).

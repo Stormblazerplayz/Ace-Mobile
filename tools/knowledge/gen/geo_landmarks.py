@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates landmark and wonder Q&A for Ace: data/geo/gen_landmarks.txt
+"""Generates landmark and wonder Q&A for Aether: data/geo/gen_landmarks.txt
 
 Source: hand-written table below from general knowledge, checked against standard references.
 Heights and dates are rounded or given as commonly cited.

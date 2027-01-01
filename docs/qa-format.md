@@ -1,6 +1,6 @@
 # The ace-qa/1 answer bank format
 
-Ace on the iPad and Ace V4 in Nimbus on the PC share this format, so answers can move between them.
+Aether on the iPad and Ace V4 in Nimbus on the PC share this format, so answers can move between them.
 
 ```json
 {
@@ -22,7 +22,7 @@ Ace on the iPad and Ace V4 in Nimbus on the PC share this format, so answers can
 - **id:** unique text, like `topic.short-name`. Learned answers start with where they came from, like `taught.` or `web.`
 - **tag:** the topic (space, animals, math, ace, feelings, and so on).
 - **q:** different ways to ask. More wordings make matching better.
-- **a:** one or more answers. Ace picks one at random so it doesn't sound the same every time.
+- **a:** one or more answers. Aether picks one at random so it doesn't sound the same every time.
 - Optional on learned entries: **source** (taught, web), **updated** (ISO date), **url** (where a web answer came from).
 
-Ace saves what it learns in `learned_qa.json` in the same format.
+Aether saves what it learns in `learned_qa.json` in the same format.

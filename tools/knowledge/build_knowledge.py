@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Builds Ace's big knowledge pack and the bigger game, recipe and phrase files.
+"""Builds Aether's big knowledge pack and the bigger game, recipe and phrase files.
 
 Run from the repo root:   python3 tools/knowledge/build_knowledge.py
 Check only (for CI):      python3 tools/knowledge/build_knowledge.py --check
 Needs: pip install regex
 
 Writes
-  Ace/Resources/knowledge.acekb   the Q&A pack (tools/knowledge/data/**/*.txt), compressed
-  Ace/Resources/recipes.json      tools/knowledge/base/recipes.json + tools/knowledge/recipes/*.json
-  Ace/Resources/trivia.json       tools/knowledge/base/trivia.json + tools/knowledge/trivia/*.json
-  Ace/Resources/twenty_questions.json   base + tools/knowledge/twenty/*.json
-  Ace/Resources/phrasebook.json   base + tools/knowledge/phrases/*.json
+  Aether/Resources/knowledge.acekb   the Q&A pack (tools/knowledge/data/**/*.txt), compressed
+  Aether/Resources/recipes.json      tools/knowledge/base/recipes.json + tools/knowledge/recipes/*.json
+  Aether/Resources/trivia.json       tools/knowledge/base/trivia.json + tools/knowledge/trivia/*.json
+  Aether/Resources/twenty_questions.json   base + tools/knowledge/twenty/*.json
+  Aether/Resources/phrasebook.json   base + tools/knowledge/phrases/*.json
 
 The pack ("ace-kb/1") is UTF-8 text compressed with raw DEFLATE (what Apple's
 NSData.decompressed(using: .zlib) reads). Lines:
@@ -21,7 +21,7 @@ NSData.decompressed(using: .zlib) reads). Lines:
   <wordings lines>    entry index \\t normalized wording \\t keyword token ids \\t all token ids (ids split by spaces)
   <words lines>       plain word \\t how many wordings use it (for typo fixes)
 Wordings are split and stemmed here with tools/knowledge/textkit.py (a copy of TextKit.swift), so the
-iPad only has to read numbers. AceTests/KnowledgePackTests.swift checks that the two still agree.
+iPad only has to read numbers. AetherTests/KnowledgePackTests.swift checks that the two still agree.
 """
 import glob
 import json
@@ -32,7 +32,7 @@ import zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
-RES = os.path.join(ROOT, "Ace", "Resources")
+RES = os.path.join(ROOT, "Aether", "Resources")
 sys.path.insert(0, HERE)
 
 import textkit as T  # noqa: E402
@@ -58,8 +58,8 @@ def build_pack():
             if len(ks) >= 2:
                 seen_keys.setdefault(ks, "core")
 
-    # The test questions in AceTests must stay never-seen, so none of them goes in word for word.
-    for case_file in glob.glob(os.path.join(ROOT, "AceTests", "*_cases.json")):
+    # The test questions in AetherTests must stay never-seen, so none of them goes in word for word.
+    for case_file in glob.glob(os.path.join(ROOT, "AetherTests", "*_cases.json")):
         for c in json.load(open(case_file, encoding="utf-8"))["cases"]:
             seen_wording.setdefault(T.normalize(c["prompt"]), "a test question")
 

@@ -7,7 +7,7 @@ first-publication years we are sure of are given, and a year is left out when ed
 book, or different countries). Public domain facts, no license needed.
 
 Run from the repo root:  python3 tools/knowledge/gen/school_books.py
-Any wording already used elsewhere in the knowledge pack (or Ace's core bank) is dropped.
+Any wording already used elsewhere in the knowledge pack (or Aether's core bank) is dropped.
 """
 import os
 import sys

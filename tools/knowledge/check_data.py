@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks Ace's knowledge sources before they are built into the app.
+"""Checks Aether's knowledge sources before they are built into the app.
 
 Run from the repo root:
     python3 tools/knowledge/check_data.py            # everything
@@ -13,7 +13,7 @@ What it checks
   - 2 to 6 wordings, lowercase, 2 to 16 words each, no question marks
   - one answer (or two, split with " || "), 15 to 600 characters each, no em dashes
   - "currently", "right now", "these days", "the current" only with a year ("as of 2025")
-  - no wording used twice anywhere (also not in Ace/Resources/qa_bank.json)
+  - no wording used twice anywhere (also not in Aether/Resources/qa_bank.json)
   - no two entries that ask the same thing with the same important words
   Lines starting with "#" (other than "# tag:") are comments.
 
@@ -29,13 +29,13 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
-RES = os.path.join(ROOT, "Ace", "Resources")
+RES = os.path.join(ROOT, "Aether", "Resources")
 # The hand-made recipes, trivia, 20 questions and phrases that came before the pack (the app files are built from these + the new ones).
 BASE = os.path.join(HERE, "base")
 
 STOP = set("""a an the is are was were be been am do does did of to in on at for and or but it its this that these those
 i me my you your we us our he she they them their his her please can could would should will shall tell say know about
-what whats how who whos when where why which there here with from by as so if then just hey ace okay ok um uh like really
+what whats how who whos when where why which there here with from by as so if then just hey aether ace okay ok um uh like really
 some any much many have has had get got give show find let lets want wanna need into up out""".split())
 
 CONTRACTIONS = {"what's": "what is", "whats": "what is", "who's": "who is", "where's": "where is", "how's": "how is",

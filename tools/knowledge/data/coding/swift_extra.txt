@@ -1,4 +1,4 @@
-# Extra Swift and SwiftUI: language corners, SwiftData queries, system frameworks and more how-tos, written by hand for Ace.
+# Extra Swift and SwiftUI: language corners, SwiftData queries, system frameworks and more how-tos, written by hand for Aether.
 # tag: coding.swift.extra
 what is asyncsequence | async sequence swift | for await loop swift => An `AsyncSequence` gives values over time, and you loop over it with `for await value in sequence`. Examples include `URL.lines` and `NotificationCenter.default.notifications(named:)`.
 what is asyncstream | asyncstream swift | make my own async sequence => `AsyncStream` lets you build your own async sequence: you get a continuation and call `continuation.yield(value)` to send values and `continuation.finish()` to end.

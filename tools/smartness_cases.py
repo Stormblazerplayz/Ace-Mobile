@@ -1,16 +1,16 @@
-"""The 300 held-out questions for Ace's smartness test.
+"""The 300 held-out questions for Aether's smartness test.
 
 Run:  python3 tools/smartness_cases.py
-It checks every case and writes AceTests/smartness_cases.json, which the
-Swift test (AceTests/SmartnessTests.swift) runs against the real brain.
+It checks every case and writes AetherTests/smartness_cases.json, which the
+Swift test (AetherTests/SmartnessTests.swift) runs against the real brain.
 
 Held out means: no prompt here is a wording in qa_bank.json, and nothing in
 the build scripts reads this file. The Swift test checks that again on device.
 
 Expectation kinds:
   bank:    list of answer-bank ids that count as right
-  skill:   the name of the skill (intent) Ace should use (with bank too, either counts)
-  unknown: Ace should say it doesn't know, or ask what you mean (not guess)
+  skill:   the name of the skill (intent) Aether should use (with bank too, either counts)
+  unknown: Aether should say it doesn't know, or ask what you mean (not guess)
   multi:   list of expectations, one per part, in order
   context: earlier messages in the same chat (for follow-up questions)
 """
@@ -21,8 +21,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-BANK = os.path.join(ROOT, "Ace", "Resources", "qa_bank.json")
-OUT = os.path.join(ROOT, "AceTests", "smartness_cases.json")
+BANK = os.path.join(ROOT, "Aether", "Resources", "qa_bank.json")
+OUT = os.path.join(ROOT, "AetherTests", "smartness_cases.json")
 
 MARS_MOONS = ["space.how-many-moons-does-mars-have", "space.planet.how-many-moons-does-mars-have"]
 
@@ -100,7 +100,7 @@ PARAPHRASE = [
     ("you're really cool", B("feelings.you-re-awesome")),
     ("what are you able to do", B("ace.what-can-you-do")),
     ("do you ever get to sleep", B("ace.do-you-sleep")),
-    ("what's your favorite colour ace", B("ace.what-is-your-favorite-color")),
+    ("what's your favorite colour aether", B("ace.what-is-your-favorite-color")),
     ("why does the sky look blue", B("space.why-is-the-sky-blue")),
     ("how many moons orbit mars", B(*MARS_MOONS)),
 ]
@@ -140,7 +140,7 @@ TYPOS = [
 
 SKILLS = [
     ("good evening to you", S("greeting")),
-    ("thanks so much ace", S("thanks")),
+    ("thanks so much aether", S("thanks")),
     ("ok bye for now", S("goodbye")),
     ("what's the time right now", S("time")),
     ("what's today's date", S("date")),
@@ -276,8 +276,8 @@ UNKNOWN = [
 ]
 
 
-# Saying Ace's name (alone or with a hello) means "are you there?", never a web search.
-NAME_CALLS = ["ace", "you there ace?", "hey ace", "yo ace", "hi ace!", "ok ace", "hello ace", "ace are you there"]
+# Saying Aether's name (alone or with a hello) means "are you there?", never a web search.
+NAME_CALLS = ["aether", "you there aether?", "hey aether", "yo aether", "hi aether!", "ok aether", "hello aether", "aether are you there"]
 
 # Room for the name calls: the last two cases of four lists go, so the first 200 stay 200.
 PARAPHRASE = PARAPHRASE[:-2]

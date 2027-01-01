@@ -1,8 +1,8 @@
-"""A Python copy of Ace/Brain/TextKit.swift (normalize, canonical, words, stem, keywords).
+"""A Python copy of Aether/Brain/TextKit.swift (normalize, canonical, words, stem, keywords).
 
 The knowledge pack stores each question's words already split and stemmed, so the iPad doesn't have to
 run TextKit's regexes over 200,000 wordings at launch. That only works if this file does exactly what
-the Swift code does. AceTests/KnowledgePackTests.swift checks a sample on the device and fails if they
+the Swift code does. AetherTests/KnowledgePackTests.swift checks a sample on the device and fails if they
 ever drift apart, so change both files together.
 
 Needs the `regex` module (pip install regex) for \\p{L} and \\p{N}, like Swift's ICU regexes.
@@ -11,7 +11,7 @@ import regex as re
 
 STOPWORDS = set("""a an the is are was were be been am do does did of to in on at for and or but it its this that these
 those i me my you your we us our he she they them their his her please can could would should will shall tell say know
-about what whats what's how who whos when where why which there here with from by as so if then just hey ace okay ok
+about what whats what's how who whos when where why which there here with from by as so if then just hey aether ace okay ok
 um uh like really some any much many have has had get got give show find let lets let's want wanna need into up
 out""".split())
 

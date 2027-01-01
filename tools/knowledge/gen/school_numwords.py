@@ -8,7 +8,7 @@ Source: no outside data. The words follow standard US English number spelling (h
 no "and" after hundred). Binary and hex values are computed here. Public domain facts, no license needed.
 
 Run from the repo root:  python3 tools/knowledge/gen/school_numwords.py
-Any wording already used elsewhere in the knowledge pack (or Ace's core bank) is dropped.
+Any wording already used elsewhere in the knowledge pack (or Aether's core bank) is dropped.
 """
 import os
 import sys

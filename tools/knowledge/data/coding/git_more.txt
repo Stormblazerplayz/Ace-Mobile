@@ -1,4 +1,4 @@
-# More Git and GitHub: commands, fixes and GitHub features, written by hand for Ace.
+# More Git and GitHub: commands, fixes and GitHub features, written by hand for Aether.
 # tag: coding.git.more
 what does git add . do | git add dot | add all files git => `git add .` stages every new and changed file in this folder and below, ready for the next commit. Check `git status` first so you do not add junk.
 what does git add -p do | stage part of a file | git add patch => `git add -p` walks through each changed chunk and asks whether to stage it, so one commit can hold just part of your changes.

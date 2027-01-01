@@ -1,7 +1,7 @@
-"""20 different ways to say each answer in Ace's bank.
+"""20 different ways to say each answer in Aether's bank.
 
 build_qa_bank.py calls these. Every answer family has 20 hand-written templates
-that keep the same facts, so Ace can say the same thing 20 ways without ever
+that keep the same facts, so Aether can say the same thing 20 ways without ever
 changing what it means. Hand-written answers get 20 versions by wrapping the
 original wording in friendly openers and closers (the facts stay word for word).
 """

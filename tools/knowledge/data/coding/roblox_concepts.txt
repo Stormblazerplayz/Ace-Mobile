@@ -1,4 +1,4 @@
-# Roblox concepts, services, security, Studio and publishing, written by hand for Ace.
+# Roblox concepts, services, security, Studio and publishing, written by hand for Aether.
 # tag: coding.roblox.concepts
 what is replicatedstorage used for | when should i use replicatedstorage | replicated storage vs server storage => ReplicatedStorage holds things both the server and every client can see, like RemoteEvents, shared ModuleScripts and models the client needs to clone. ServerStorage is only on the server, so put secret things there.
 what is serverstorage used for | why use server storage | where do i keep maps and tools on the server => ServerStorage holds things only the server can reach, like maps, tools to give out, and NPC templates. Clients cannot see or steal what is in it.

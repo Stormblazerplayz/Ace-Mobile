@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generates US state Q&A for Ace: data/geo/gen_us_states.txt
+"""Generates US state Q&A for Aether: data/geo/gen_us_states.txt
 
 Source: hand-written table below, from general knowledge, checked against standard references
 (US Census Bureau 2020 census counts and regions, state admission dates, official state nicknames
-and state birds). Capitals and postal abbreviations are already in Ace's older bank, so they are
+and state birds). Capitals and postal abbreviations are already in Aether's older bank, so they are
 not repeated here.
 
 Run from the repo root:  python3 tools/knowledge/gen/geo_us_states.py

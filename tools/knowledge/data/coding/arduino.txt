@@ -1,4 +1,4 @@
-# Arduino and electronics basics, written by hand for Ace.
+# Arduino and electronics basics, written by hand for Aether.
 # tag: coding.arduino
 what is an arduino | what is arduino used for | arduino explained => Arduino is a small, cheap programmable board (a microcontroller) plus free software for writing code to it. You use it to read sensors and control LEDs, motors, buzzers and screens.
 what is a microcontroller | microcontroller vs computer | what is an mcu => A microcontroller is a tiny computer on one chip, with its own processor, memory and input/output pins. It runs one program over and over, which is perfect for gadgets and robots.

@@ -1,4 +1,4 @@
-# Swift language, written by hand for Ace.
+# Swift language, written by hand for Aether.
 # tag: coding.swift
 what is swift used for | swift programming language => Swift is Apple's programming language for iPhone, iPad, Mac, Apple Watch and Apple TV apps. It is fast, safe and fairly easy to read, and it also runs on Linux and Windows.
 who made swift | when did swift come out | swift history => Apple released Swift in 2014 as a modern replacement for Objective-C. Chris Lattner started the project, and it became open source in 2015.

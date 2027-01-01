@@ -9,7 +9,7 @@ factors, the standard Roman numeral rules) or from standard formulas (a polygon'
 Polygon and solid names are the usual English math names. Public domain facts, no license needed.
 
 Run from the repo root:  python3 tools/knowledge/gen/school_math.py
-Any wording already used elsewhere in the knowledge pack (or Ace's core bank) is dropped.
+Any wording already used elsewhere in the knowledge pack (or Aether's core bank) is dropped.
 """
 import glob
 import os

@@ -1,4 +1,4 @@
-# Even more Python: pygame details, turtle, pitfalls and handy tricks, written by hand for Ace.
+# Even more Python: pygame details, turtle, pitfalls and handy tricks, written by hand for Aether.
 # tag: coding.python.pygame
 what is pygame.init | pygame init | why call pygame.init => `pygame.init()` starts up all of pygame's modules, like fonts and sound. Call it once at the top before making the window.
 what is pygame.display.set_mode | make pygame window size | set_mode pygame => `screen = pygame.display.set_mode((800, 600))` opens an 800 by 600 window and gives you the Surface to draw on.

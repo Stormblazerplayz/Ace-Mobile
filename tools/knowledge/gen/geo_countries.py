@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates country Q&A for Ace: data/geo/gen_countries_*.txt
+"""Generates country Q&A for Aether: data/geo/gen_countries_*.txt
 
 Sources
   - mledoze/countries, countries.json (https://github.com/mledoze/countries), licensed under the
@@ -11,7 +11,7 @@ Sources
   - geo_country_data.py: hand-written tables (leader titles, population as of 2024, biggest cities,
     highest points, independence, flags, food, what each country is known for) and fixes where the
     data set is out of date or unclear.
-  - tools/qa_data_world.py: capitals and continents already in Ace's older bank (not repeated here).
+  - tools/qa_data_world.py: capitals and continents already in Aether's older bank (not repeated here).
 
 Run from the repo root:  python3 tools/knowledge/gen/geo_countries.py
 """

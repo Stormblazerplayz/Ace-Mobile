@@ -1,23 +1,23 @@
-"""100 never-seen questions in Storm's style for Ace's big knowledge pack.
+"""100 never-seen questions in Storm's style for Aether's big knowledge pack.
 
 Written Nov 15, 2026, BEFORE any of the new knowledge was added, so the before and
 after scores are honest. Don't change these after seeing a score. Write a new set instead.
 
 Run:  python3 tools/knowledge_cases.py
-Writes AceTests/knowledge_cases.json, which AceTests/KnowledgeTests.swift runs against
+Writes AetherTests/knowledge_cases.json, which AetherTests/KnowledgeTests.swift runs against
 the real brain and prints as "KNOWLEDGE SCORE".
 
-Each case passes when Ace picks an answer (sure or a guess) whose text has the right facts:
+Each case passes when Aether picks an answer (sure or a guess) whose text has the right facts:
   has:    a list of groups. Every group needs at least one of its strings in the answer
           (not case sensitive). [["Lima"]] means the answer must say Lima.
   skill:  this skill also counts as right (like "script" for "make a part spin in roblox").
-  unknown: Ace should say it doesn't know or ask what you mean, not guess.
+  unknown: Aether should say it doesn't know or ask what you mean, not guess.
 """
 import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "AceTests", "knowledge_cases.json")
+OUT = os.path.join(HERE, "..", "AetherTests", "knowledge_cases.json")
 
 
 def H(*groups, skill=None):
@@ -135,7 +135,7 @@ CASES = [
     ("cooking", "how many tablespoons are in a cup", H("16", skill="convert")),
     ("cooking", "what can i use instead of eggs in baking", H(("banana", "applesauce", "flax"))),
     ("cooking", "what temperature should chicken be cooked to", H(("165", "74"))),
-    # Things Ace can't know (it should say so, not guess)
+    # Things Aether can't know (it should say so, not guess)
     ("unknown", "what's my teacher's name", U),
     ("unknown", "how many pencils are in my backpack", U),
     ("unknown", "what did my dog eat today", U),

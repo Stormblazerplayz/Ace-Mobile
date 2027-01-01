@@ -6,7 +6,7 @@ Source: no outside data. The tables are written by hand from standard school gra
 British variants are noted where common). Public domain facts, no license needed.
 
 Run from the repo root:  python3 tools/knowledge/gen/school_wordforms.py
-Any wording already used elsewhere in the knowledge pack (or Ace's core bank) is dropped.
+Any wording already used elsewhere in the knowledge pack (or Aether's core bank) is dropped.
 """
 import os
 import sys

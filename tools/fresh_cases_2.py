@@ -1,25 +1,25 @@
-"""Fresh set 2: 50 more questions Ace has never been tuned on.
+"""Fresh set 2: 50 more questions Aether has never been tuned on.
 
 Written Nov 15, 2026, BEFORE the matching fixes in the same pull request, because the first
 fresh set (tools/fresh_cases.py) was used to find those fixes and so isn't fresh any more.
 Don't change these after seeing a score. Write a new set instead.
 
 Run:  python3 tools/fresh_cases_2.py
-Writes AceTests/fresh_cases_2.json, which AceTests/FreshQuestions2Tests.swift runs against the
+Writes AetherTests/fresh_cases_2.json, which AetherTests/FreshQuestions2Tests.swift runs against the
 real brain and prints as "FRESH2 SCORE". It never fails the build.
 
-Like the knowledge set, a case passes when Ace picks an answer (sure or a guess) whose text has
+Like the knowledge set, a case passes when Aether picks an answer (sure or a guess) whose text has
 the right facts, so it doesn't matter which of two answers that say the same thing wins.
   has:     groups of strings. Every group needs one of its strings in the answer.
   skill:   this skill counts as right.
-  unknown: Ace should say it doesn't know or ask what you mean, not guess.
+  unknown: Aether should say it doesn't know or ask what you mean, not guess.
 """
 import json
 import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "AceTests", "fresh_cases_2.json")
+OUT = os.path.join(HERE, "..", "AetherTests", "fresh_cases_2.json")
 
 
 def H(*groups, skill=None):
@@ -83,14 +83,14 @@ CASES = [
     ("skill", "write me a python script that counts to ten", S("script")),
     ("skill", "remind me to feed the dog at 6", S("reminder")),
     ("skill", "is it going to rain today", S("weather")),
-    # Personal things Ace can't know.
+    # Personal things Aether can't know.
     ("unknown", "what's my cousin's favorite color", U),
     ("unknown", "how tall is my brother", U),
     ("unknown", "what did my mom make for dinner last night", U),
     ("unknown", "what time does my soccer practice start", U),
     # Harder wordings.
     ("paraphrase", "if i wanted to know how deep the ocean goes what would the answer be", H(("11,000", "11000", "Mariana", "36,000", "10,9"))),
-    ("paraphrase", "yo ace whats the closest planet to the sun", H("Mercury")),
+    ("paraphrase", "yo aether whats the closest planet to the sun", H("Mercury")),
 ]
 
 
@@ -102,7 +102,7 @@ def main():
     with open(OUT, "w") as f:
         json.dump({"format": "ace-knowledge/1", "count": len(cases), "cases": cases}, f, indent=1)
         f.write("\n")
-    print(f"Wrote {len(cases)} fresh-2 cases to AceTests/fresh_cases_2.json")
+    print(f"Wrote {len(cases)} fresh-2 cases to AetherTests/fresh_cases_2.json")
 
 
 if __name__ == "__main__":

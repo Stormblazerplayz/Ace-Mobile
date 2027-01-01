@@ -1,4 +1,4 @@
-"""More hand-written Q&A for Ace's bank: general knowledge for curious kids.
+"""More hand-written Q&A for Aether's bank: general knowledge for curious kids.
 
 Same format as GENERAL in qa_data_general.py, one entry per line:
     question | another way to ask | ... => answer || another way to answer

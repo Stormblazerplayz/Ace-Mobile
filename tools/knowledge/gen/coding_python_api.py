@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds data/coding/gen_python_api.txt: plain-words answers about Python built-ins and standard library.
 
-Source: the descriptions below were written by hand for Ace from the Python 3 documentation
+Source: the descriptions below were written by hand for Aether from the Python 3 documentation
 (docs.python.org, PSF license). The script checks every name really exists in the Python that runs it
 (it imports the module and looks the name up), so typos or made-up functions fail the build.
 

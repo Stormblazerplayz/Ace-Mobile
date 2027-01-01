@@ -1,4 +1,4 @@
-"""Builds Ace/Resources/replies.json: 20 ways to say every canned reply Ace has.
+"""Builds Aether/Resources/replies.json: 20 ways to say every canned reply Aether has.
 
 Run from the repo root:  python3 tools/build_replies.py
 The wordings live in tools/replies/part_*.json and are checked against
@@ -21,7 +21,7 @@ for p in parts:
     merged.update(json.load(open(p)))
 out = {"format": "ace-replies/1", "count": len(merged),
        "replies": {k: {"required": spec[k]["req"], "say": merged[k]} for k in sorted(merged)}}
-path = os.path.join(HERE, "..", "Ace", "Resources", "replies.json")
+path = os.path.join(HERE, "..", "Aether", "Resources", "replies.json")
 with open(path, "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
     f.write("\n")

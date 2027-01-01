@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Builds Ace/Resources/sass_pack.json, Sassy mode's own data set.
+"""Builds Aether/Resources/sass_pack.json, Sassy mode's own data set.
 
     python3 tools/sass_pack/build.py          # build and check
     python3 tools/sass_pack/build.py --check  # only check, fail if the file is out of date
 
 Checks every line for banned words, and that no two answers claim the same question
-(using a copy of Ace's own word matching from Ace/Brain/TextKit.swift).
+(using a copy of Aether's own word matching from Aether/Brain/TextKit.swift).
 
 Every line and answer gets a sass level for the slider in Settings:
 1 = Mild (light quips, from mild.py), 2 = Spicy, 3 = Extra (stage directions, ALL CAPS,
@@ -25,10 +25,10 @@ from mild import MILD, MILD_OPEN, MILD_CLOSE, LEVELS  # noqa: E402
 from talk import TALK, JOKE_ASKS, JOKES  # noqa: E402
 from facts import COUNTRIES, BABIES, GROUPS, SHAPES, SYMBOLS, FACTS  # noqa: E402
 
-OUT = os.path.join(ROOT, "Ace", "Resources", "sass_pack.json")
-TEXTKIT = os.path.join(ROOT, "Ace", "Brain", "TextKit.swift")
+OUT = os.path.join(ROOT, "Aether", "Resources", "sass_pack.json")
+TEXTKIT = os.path.join(ROOT, "Aether", "Brain", "TextKit.swift")
 
-# Kept in step with Sass.banned in Ace/Brain/Sass.swift (SassTests checks the app side too).
+# Kept in step with Sass.banned in Aether/Brain/Sass.swift (SassTests checks the app side too).
 # Insults and swears: never anywhere.
 BANNED = ["stupid", "dumb", "idiot", "moron", "ugly", "fat", "loser", "shut up", "hate you", "damn", "hell",
           "crap", "suck", "sucks", "pathetic", "worthless", "brainless", "freak", "weirdo", "shut it",
@@ -36,7 +36,7 @@ BANNED = ["stupid", "dumb", "idiot", "moron", "ugly", "fat", "loser", "shut up",
 # Fine in a checked fact ("your heart pumps blood"), never in a sassy line, small talk or a joke.
 GRIM = ["kill", "die", "dead", "blood"]
 
-# MARK: A copy of Ace's word matching (TextKit.swift), so the builder sees questions the way the app does.
+# MARK: A copy of Aether's word matching (TextKit.swift), so the builder sees questions the way the app does.
 
 src = open(TEXTKIT, encoding="utf-8").read()
 
@@ -113,8 +113,8 @@ def keywords(text):
             if w not in STOPWORDS or (i == len(ws) - 1 and w in SUBJECT_AT_END)]
 
 
-# Filler that doesn't change a small-talk question ("hey ace, how are you please").
-FILLER = {"hey", "hi", "hello", "ace", "please", "pls", "plz", "so", "um", "uh", "oh", "well", "yo"}
+# Filler that doesn't change a small-talk question ("hey aether, how are you please").
+FILLER = {"hey", "hi", "hello", "aether", "ace", "please", "pls", "plz", "so", "um", "uh", "oh", "well", "yo"}
 
 
 def phrase_key(text):

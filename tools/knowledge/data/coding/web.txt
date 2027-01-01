@@ -1,4 +1,4 @@
-# JavaScript, HTML, CSS, JSON, Node and Electron basics, written by hand for Ace.
+# JavaScript, HTML, CSS, JSON, Node and Electron basics, written by hand for Aether.
 # tag: coding.web.basics
 what is javascript used for | js meaning => JavaScript is the programming language of web pages. It makes sites interactive, and with Node.js it also runs servers, tools and desktop apps like Electron apps.
 is java the same as javascript | java vs javascript | difference between java and javascript => No. They are different languages that just have similar names. JavaScript runs in browsers and Node.js; Java is a separate language often used for Android and Minecraft Java Edition.
@@ -132,6 +132,6 @@ what is a shortcut in electron | globalshortcut | keyboard shortcut electron => 
 what is vs code | visual studio code | best code editor => VS Code is a free code editor from Microsoft with extensions for almost every language, a built-in terminal, Git support and debugging. It is itself built with Electron.
 what is live server | auto reload html | preview html vs code => Live Server is a VS Code extension that serves your page locally and reloads the browser every time you save.
 what is markdown | markdown syntax | md file => Markdown is a simple text format: `# Heading`, `**bold**`, `*italic*`, `- list item` and links in brackets and parentheses. README files on GitHub use it.
-what is yaml | yaml file | yml => YAML is a settings format that uses indentation instead of braces, like `name: Ace` and lists with `- item`. Indentation must use spaces.
+what is yaml | yaml file | yml => YAML is a settings format that uses indentation instead of braces, like `name: Aether` and lists with `- item`. Indentation must use spaces.
 what is xml | xml vs json | xml format => XML is a data format using tags like HTML, `<name>Sam</name>`. JSON is shorter and more common for web APIs.
 what is csv | csv file | comma separated values => CSV is a plain text table where each line is a row and commas separate the columns. Spreadsheets can open and save it.

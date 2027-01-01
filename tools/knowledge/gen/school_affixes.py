@@ -6,7 +6,7 @@ Source: no outside data. The table below is written by hand from standard school
 (meanings checked against ordinary dictionary etymologies). Public domain facts, no license needed.
 
 Run from the repo root:  python3 tools/knowledge/gen/school_affixes.py
-Any wording already used elsewhere in the knowledge pack (or Ace's core bank) is dropped.
+Any wording already used elsewhere in the knowledge pack (or Aether's core bank) is dropped.
 """
 import os
 import sys

@@ -1,4 +1,4 @@
-# General computer science and coding ideas, written by hand for Ace.
+# General computer science and coding ideas, written by hand for Aether.
 # tag: coding.cs
 how does a computer run code | how do computers understand code | how does code become something the computer does => Your code is turned into machine code, either ahead of time by a compiler or while it runs by an interpreter. The CPU then fetches, decodes and executes those tiny instructions billions of times a second.
 how do computers store numbers | how does a computer count | numbers in binary => Computers store numbers in binary using bits that are on or off. For example 13 is 1101: one 8, one 4, no 2 and one 1.

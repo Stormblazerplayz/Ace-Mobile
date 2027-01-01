@@ -1,6 +1,6 @@
 # XcodeGen spec. The Xcode project is generated from this file
-# (run `xcodegen generate`), so Ace.xcodeproj is never committed.
-name: Ace
+# (run `xcodegen generate`), so Aether.xcodeproj is never committed.
+name: Aether
 options:
   bundleIdPrefix: com.stormblazerplayz
   deploymentTarget:
@@ -11,23 +11,24 @@ settings:
     MARKETING_VERSION: "4.0.0"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_VERSION: "5.0"
-    # The CI build can change this with ACE_BUNDLE_ID=... The widget follows it.
-    ACE_BUNDLE_ID: com.stormblazerplayz.ace
+    # The CI build can change this with AETHER_BUNDLE_ID=... The widget follows it.
+    # It kept the app's old name (Ace) on purpose: a new ID would be a new app to Apple, with no saved chats.
+    AETHER_BUNDLE_ID: com.stormblazerplayz.ace
 targets:
-  Ace:
+  Aether:
     type: application
     platform: iOS
     sources:
-      - path: Ace
+      - path: Aether
     dependencies:
-      - target: AceWidgets
+      - target: AetherWidgets
         embed: true
     settings:
       base:
-        PRODUCT_NAME: Ace
-        PRODUCT_BUNDLE_IDENTIFIER: $(ACE_BUNDLE_ID)
+        PRODUCT_NAME: Aether
+        PRODUCT_BUNDLE_IDENTIFIER: $(AETHER_BUNDLE_ID)
         INFOPLIST_FILE: Config/Info.plist
-        CODE_SIGN_ENTITLEMENTS: Config/Ace.entitlements
+        CODE_SIGN_ENTITLEMENTS: Config/Aether.entitlements
         GENERATE_INFOPLIST_FILE: NO
         TARGETED_DEVICE_FAMILY: "1,2"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
@@ -36,17 +37,17 @@ targets:
         ENABLE_PREVIEWS: YES
     scheme:
       testTargets:
-        - AceTests
-  AceWidgets:
+        - AetherTests
+  AetherWidgets:
     type: app-extension
     platform: iOS
     sources:
       - path: Widgets
-      - path: Ace/Shared
+      - path: Aether/Shared
     settings:
       base:
-        PRODUCT_NAME: AceWidgets
-        PRODUCT_BUNDLE_IDENTIFIER: $(ACE_BUNDLE_ID).widgets
+        PRODUCT_NAME: AetherWidgets
+        PRODUCT_BUNDLE_IDENTIFIER: $(AETHER_BUNDLE_ID).widgets
         INFOPLIST_FILE: Config/Widgets-Info.plist
         GENERATE_INFOPLIST_FILE: NO
         TARGETED_DEVICE_FAMILY: "1,2"
@@ -54,17 +55,17 @@ targets:
         ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME: WidgetBackground
         CODE_SIGN_STYLE: Automatic
         SKIP_INSTALL: YES
-  AceTests:
+  AetherTests:
     type: bundle.unit-test
     platform: iOS
     sources:
-      - path: AceTests
+      - path: AetherTests
     dependencies:
-      - target: Ace
+      - target: Aether
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: $(ACE_BUNDLE_ID).tests
+        PRODUCT_BUNDLE_IDENTIFIER: $(AETHER_BUNDLE_ID).tests
         GENERATE_INFOPLIST_FILE: YES
-        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Ace.app/Ace
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Aether.app/Aether
         BUNDLE_LOADER: $(TEST_HOST)
         CODE_SIGN_STYLE: Automatic

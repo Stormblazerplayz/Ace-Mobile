@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plays Ace's 20 questions against every thing it knows, the same way the app and its test do.
+"""Plays Aether's 20 questions against every thing it knows, the same way the app and its test do.
 
 Run from the repo root:
     python3 tools/knowledge/twenty/simulate.py          # win rate and the things it missed
@@ -7,8 +7,8 @@ Run from the repo root:
 
 It merges tools/knowledge/base/twenty_questions.json with tools/knowledge/twenty/new.json (new questions and
 things, added after the built-in ones) and existing_answers.json (the built-in things' answers to the new
-questions), then copies the Swift code in Ace/Brain/Games.swift (TwentyQuestions.weights, nextQuestion,
-nextMove) and the way AceTests/GamesTests.swift answers:
+questions), then copies the Swift code in Aether/Brain/Games.swift (TwentyQuestions.weights, nextQuestion,
+nextMove) and the way AetherTests/GamesTests.swift answers:
   - a value >= 0.75 says "yes" (1), <= 0.25 says "no" (0), anything else says "maybe" (0.5)
   - a guess of the right name wins; a wrong guess is ruled out and still uses one of the 20 moves
 It also checks that every thing answers every question with 0, 0.5 or 1.
@@ -25,10 +25,10 @@ MAX_QUESTIONS = 20
 
 def load():
     # The built-in data before the knowledge pack is merged in (build_knowledge.py writes the merged copy to
-    # Ace/Resources). Falls back to Ace/Resources when there is no base copy.
+    # Aether/Resources). Falls back to Aether/Resources when there is no base copy.
     base = os.path.join(HERE, "..", "base", "twenty_questions.json")
     if not os.path.exists(base):
-        base = os.path.join(ROOT, "Ace", "Resources", "twenty_questions.json")
+        base = os.path.join(ROOT, "Aether", "Resources", "twenty_questions.json")
     core = json.load(open(base, encoding="utf-8"))
     new = json.load(open(os.path.join(HERE, "new.json"), encoding="utf-8"))
     extra_path = os.path.join(HERE, "existing_answers.json")

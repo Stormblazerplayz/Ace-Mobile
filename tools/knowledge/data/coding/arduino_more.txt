@@ -1,4 +1,4 @@
-# More Arduino: modules, ESP32, code patterns and fixes, written by hand for Ace.
+# More Arduino: modules, ESP32, code patterns and fixes, written by hand for Aether.
 # tag: coding.arduino.more
 how do i use a sound sensor with arduino | microphone module arduino | clap sensor arduino => Sound sensor modules have a digital output that goes HIGH or LOW past a level set by their little knob, and some have an analog output to read loudness with `analogRead`.
 how do i use a soil moisture sensor | soil sensor arduino | plant watering arduino => Read its analog output with `analogRead`; wetter soil gives a different number than dry soil. Power it only while reading to stop the probe corroding fast.
