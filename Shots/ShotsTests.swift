@@ -21,7 +21,9 @@ final class ShotsTests: XCTestCase {
     func say(_ text: String, _ name: String) {
         let f = app.descendants(matching: .any).matching(NSPredicate(format: "placeholderValue == 'Talk to Aether'")).firstMatch
         guard f.waitForExistence(timeout: 5) else { shot("nofield-\(name)"); return }
-        f.tap(); f.typeText(text + "\n")
+        f.tap(); f.typeText(text)
+        guard let send = app.buttons.matching(NSPredicate(format: "label == %@", "Send")).allElementsBoundByIndex.first(where: { $0.frame.width < 60 && $0.isHittable }) else { shot("nosend-\(name)"); return }
+        send.tap()
         sleep(5); alerts(name); shot(name)
     }
     func tap(_ label: String) -> Bool {
@@ -38,31 +40,5 @@ final class ShotsTests: XCTestCase {
         say("rock paper scissors", "03-rps")
         say("rock", "04-rps-round")
         say("open aether games", "05-games")
-    }
-    func test2Apps() {
-        open()
-        guard tap("Aether apps") else { return }
-        sleep(2); shot("06-apps")
-        let piano = app.buttons["app-piano"]
-        if piano.waitForExistence(timeout: 3) { piano.tap(); sleep(3); shot("07-piano") }
-    }
-    func test3Settings() {
-        open()
-        let orb = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Aether, '")).firstMatch
-        guard orb.waitForExistence(timeout: 5) else { shot("no-orb"); return }
-        orb.tap(); sleep(3); shot("08-settings")
-        for i in 0..<6 { app.swipeUp(); sleep(1); shot("09-settings\(i)") }
-    }
-    func test4Call() {
-        open()
-        if tap("Call Aether") { sleep(2); alerts("call"); sleep(4); shot("10-call") }
-    }
-    func test5Icon() {
-        open()
-        XCUIDevice.shared.press(.home); sleep(2); shot("11-home")
-        for i in 0..<3 {
-            if board.icons["Aether"].exists && board.icons["Aether"].isHittable { shot("12-icon"); return }
-            board.swipeLeft(); sleep(1); shot("12-home\(i)")
-        }
     }
 }
