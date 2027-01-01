@@ -793,13 +793,13 @@
   "orig": "I didn't catch that. Hold the orb and try again.",
   "note": "Speech recognition got nothing. Mention holding the orb."
  },
- "heyAceOn": {
+ "heyAetherOn": {
   "req": [],
   "opt": [],
   "orig": "Okay! Say \"Hey Aether\" any time while I'm open.",
   "note": "Hands-free wake word turned on. Must include \"Hey Aether\" in double quotes and say it only works while the app is open."
  },
- "heyAceOff": {
+ "heyAetherOff": {
   "req": [],
   "opt": [],
   "orig": "Okay, I stopped listening for \"Hey Aether\".",

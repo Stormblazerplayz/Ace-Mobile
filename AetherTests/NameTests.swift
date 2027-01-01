@@ -60,6 +60,18 @@ final class NameTests: XCTestCase {
         XCTAssertEqual(try JSONDecoder().decode([Speaker].self, from: Data(#"["ace","user"]"#.utf8)), [.ace, .user])
     }
 
+    @MainActor
+    func testTheHandsFreeSwitchKeepsItsSetting() {
+        // Saved as "heyAce" before the rename. Losing it would quietly turn hands-free off.
+        let d = UserDefaults.standard
+        let before = d.object(forKey: "heyAce")
+        defer { if let before { d.set(before, forKey: "heyAce") } else { d.removeObject(forKey: "heyAce") } }
+        d.set(true, forKey: "heyAce")
+        XCTAssertTrue(SettingsStore().heyAether)
+        d.set(false, forKey: "heyAce")
+        XCTAssertFalse(SettingsStore().heyAether)
+    }
+
     func testOldLinksStillOpenTheApp() {
         let types = Bundle.main.object(forInfoDictionaryKey: "CFBundleURLTypes") as? [[String: Any]]
         let schemes = types?.first?["CFBundleURLSchemes"] as? [String]

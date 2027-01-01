@@ -109,7 +109,7 @@
   "Let's try that again. Hold the orb and say it one more time.",
   "I didn't hear anything that time. Hold the orb and try again."
  ],
- "heyAceOn": [
+ "heyAetherOn": [
   "Okay! Say \"Hey Aether\" any time while I'm open.",
   "You got it. Say \"Hey Aether\" any time while I'm open.",
   "Done! Just say \"Hey Aether\" while I'm open.",
@@ -131,7 +131,7 @@
   "Got it! Say \"Hey Aether\" anytime the app is open.",
   "Listening for \"Hey Aether\" now. It works whenever I'm open."
  ],
- "heyAceOff": [
+ "heyAetherOff": [
   "Okay, I stopped listening for \"Hey Aether\".",
   "Got it. I'm not listening for \"Hey Aether\" anymore.",
   "Done. I'll stop listening for \"Hey Aether\".",

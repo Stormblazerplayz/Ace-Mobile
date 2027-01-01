@@ -1133,7 +1133,7 @@
     "Seems you mean \"{question}\"."
    ]
   },
-  "heyAceOff": {
+  "heyAetherOff": {
    "required": [],
    "say": [
     "Okay, I stopped listening for \"Hey Aether\".",
@@ -1158,7 +1158,7 @@
     "All done. I'm not listening for \"Hey Aether\" now."
    ]
   },
-  "heyAceOn": {
+  "heyAetherOn": {
    "required": [],
    "say": [
     "Okay! Say \"Hey Aether\" any time while I'm open.",

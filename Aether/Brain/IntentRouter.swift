@@ -167,7 +167,7 @@ enum IntentRouter {
         guard !greeting.isEmpty || !name.isEmpty, !rest.isEmpty else { return text }
         // A real question or command has to follow, not just more chat ("hey aether!!").
         guard rest.rangeOfCharacter(from: .alphanumerics) != nil else { return text }
-        // "Hello Aether ..." or "Aether, ..." is clearly talking to Aether. "Aether of spades" isn't, so the name alone needs a comma.
+        // "Hello Aether ..." or "Aether, ..." is clearly talking to Aether. "Ace of spades" isn't, so the name alone needs a comma.
         let marked = (!greeting.isEmpty && !name.isEmpty) || !greetingMark.isEmpty || !nameMark.isEmpty
         let starts = #"^(what|what's|whats|who|who's|whos|where|where's|when|why|how|how's|which|is|are|was|were|can|could|do|does|did|will|would|should|tell|show|give|make|set|play|start|stop|open|turn|find|search|remind|add|let's|lets|please|define|translate|calculate|explain|convert|spell|i|i'm|im|my|whats|help)\b"#
         guard marked || Rx.matches(starts, rest) else { return text }
