@@ -1,4 +1,4 @@
-# More Python error messages explained, written by hand for Ace.
+# More Python error messages explained, written by hand for Aether.
 # tag: coding.python.errors
 what does list object is not callable mean | list is not callable python | called a list like a function => You put `()` after a list, often because you named a variable `list` and then called `list(...)`, or wrote `items(0)` instead of `items[0]`.
 what does float object is not callable mean | float not callable python | number not callable => You put `()` right after a number, like `2(3 + 4)`. Python needs `2 * (3 + 4)`, or you reused a function's name for a number.

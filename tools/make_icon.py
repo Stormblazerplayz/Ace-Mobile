@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draws Ace's 1024x1024 app icon (glowing orb with two eyes) in Nimbus colors.
+"""Draws Aether's 1024x1024 app icon (glowing orb with two eyes) in Nimbus colors.
 
 Run from the repo root:  python3 tools/make_icon.py
 Writes the icon into the app and widget asset catalogs.
@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TARGETS = [
-    os.path.join(ROOT, "Ace", "Resources", "Assets.xcassets", "AppIcon.appiconset", "AppIcon.png"),
+    os.path.join(ROOT, "Aether", "Resources", "Assets.xcassets", "AppIcon.appiconset", "AppIcon.png"),
 ]
 S = 1024
 BG_TOP = (14, 12, 31)      # #0E0C1F

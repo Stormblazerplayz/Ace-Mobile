@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>Ace</string>
+	<string>Aether</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -27,6 +27,7 @@
 			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
+				<string>aether</string>
 				<string>ace</string>
 			</array>
 		</dict>
@@ -46,28 +47,28 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Ace finds your Govee and Twinkly lights on your Wi-Fi so it can turn them on, dim them and change their colors.</string>
+	<string>Aether finds your Govee and Twinkly lights on your Wi-Fi so it can turn them on, dim them and change their colors.</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Ace listens while you hold the orb, after you say "Hey Ace" with hands-free on, and while you're on a voice call with Ace.</string>
+	<string>Aether listens while you hold the orb, after you say "Hey Aether" with hands-free on, and while you're on a voice call with Aether.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>Ace turns what you say into text so it can answer you.</string>
+	<string>Aether turns what you say into text so it can answer you.</string>
 	<key>NSSupportsLiveActivities</key>
 	<true/>
 	<key>NSHomeKitUsageDescription</key>
-	<string>Ace turns your lights, plugs, fans, thermostat and robot vacuum on and off when you ask. It never touches locks, garage doors or alarms.</string>
+	<string>Aether turns your lights, plugs, fans, thermostat and robot vacuum on and off when you ask. It never touches locks, garage doors or alarms.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Ace saves a sketch to your Photos when you pick Save Image from its share button.</string>
+	<string>Aether saves a sketch to your Photos when you pick Save Image from its share button.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>Ace uses the camera when you take a photo to show it. The photo stays on your iPad.</string>
+	<string>Aether uses the camera when you take a photo to show it. The photo stays on your iPad.</string>
 	<key>NSCalendarsFullAccessUsageDescription</key>
-	<string>Ace makes a Nimbus calendar and adds, changes, or deletes events only after you say yes. It also tells you what's coming up.</string>
+	<string>Aether makes a Nimbus calendar and adds, changes, or deletes events only after you say yes. It also tells you what's coming up.</string>
 	<key>NSRemindersFullAccessUsageDescription</key>
-	<string>Ace adds the reminders you ask for to a Nimbus list and tells you when one is due.</string>
+	<string>Aether adds the reminders you ask for to a Nimbus list and tells you when one is due.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

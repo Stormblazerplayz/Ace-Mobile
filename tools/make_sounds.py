@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthesizes Ace V4's sound set (mono, 44.1 kHz, 16-bit WAV).
+"""Synthesizes Aether V4's sound set (mono, 44.1 kHz, 16-bit WAV).
 
 Run from the repo root:  python3 tools/make_sounds.py
 Every sound is made from math here, so there are no licensing worries.
@@ -11,7 +11,7 @@ import wave
 import numpy as np
 
 SR = 44100
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "Ace", "Resources", "Sounds")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "Aether", "Resources", "Sounds")
 rng = np.random.default_rng(7)
 
 
@@ -223,7 +223,7 @@ def sleep_whoosh():
 
 
 def send():
-    """Quick upward swoosh when a message goes to Ace."""
+    """Quick upward swoosh when a message goes to Aether."""
     d = 0.25
     n = int(SR * d)
     noise = rng.standard_normal(n)
@@ -235,7 +235,7 @@ def send():
 
 # Short, quiet sounds for when the orb changes mood (Settings > Mood sounds).
 def mood_listen():
-    """Two soft rising blips: Ace is listening."""
+    """Two soft rising blips: Aether is listening."""
     buf = np.zeros(int(SR * 0.22))
     place(buf, bell(880.0, 0.12, decay=9.0), 0.0)
     place(buf, bell(1318.5, 0.14, decay=9.0), 0.07)
@@ -243,7 +243,7 @@ def mood_listen():
 
 
 def mood_think():
-    """A small low "hmm" bubble: Ace is thinking."""
+    """A small low "hmm" bubble: Aether is thinking."""
     d = 0.26
     n = int(SR * d)
     x = sweep(300, 360, d) * env(n, 0.03, 0.15)
@@ -252,7 +252,7 @@ def mood_think():
 
 
 def mood_happy():
-    """A quick bright chirp up a major third: Ace is happy."""
+    """A quick bright chirp up a major third: Aether is happy."""
     buf = np.zeros(int(SR * 0.26))
     place(buf, bell(1046.5, 0.14, decay=8.0), 0.0)
     place(buf, bell(1318.5, 0.18, decay=7.0), 0.06)
@@ -260,7 +260,7 @@ def mood_happy():
 
 
 def mood_confused():
-    """A little "huh?" that dips and comes back up: Ace isn't sure."""
+    """A little "huh?" that dips and comes back up: Aether isn't sure."""
     d = 0.3
     n = int(SR * d)
     f = np.concatenate([np.geomspace(520, 380, n // 2), np.geomspace(380, 560, n - n // 2)])
@@ -269,7 +269,7 @@ def mood_confused():
 
 
 def mood_sleep():
-    """Two gentle falling notes: Ace is going to sleep."""
+    """Two gentle falling notes: Aether is going to sleep."""
     buf = np.zeros(int(SR * 0.42))
     place(buf, bell(659.3, 0.2, decay=6.0), 0.0)
     place(buf, bell(523.3, 0.28, decay=5.0), 0.12)

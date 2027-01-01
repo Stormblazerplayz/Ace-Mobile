@@ -1,4 +1,4 @@
-"""Extra Minecraft Java Edition entries for Ace's knowledge pack.
+"""Extra Minecraft Java Edition entries for Aether's knowledge pack.
 
 Writes three files in data/games:
   gen_minecraft_uses.txt      "what can you make with X", from minecraft-data 1.21.8 recipes.json

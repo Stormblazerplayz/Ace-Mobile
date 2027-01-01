@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Checks Ace's built-in Swift scripts: each one must type-check on its own against the iOS 17 SDK.
+# Checks Aether's built-in Swift scripts: each one must type-check on its own against the iOS 17 SDK.
 # Needs a Mac with Xcode. Run from the repo root: bash tools/scripts/check_swift.sh
 set -uo pipefail
 DIR="tools/scripts/swift"

@@ -60,7 +60,7 @@ MILD = {
     ],
     "recipe": [
         "Ooh, cooking time.",
-        "Chef Ace, ready to help.",
+        "Chef Aether, ready to help.",
         "This one sounds tasty.",
         "Grab your apron.",
         "Yum, good pick.",
@@ -296,7 +296,7 @@ MILD = {
     ],
     "sassy.off": [
         "Okay, back to normal.",
-        "Normal Ace is back.",
+        "Normal Aether is back.",
         "Sassy mode off.",
     ],
 }

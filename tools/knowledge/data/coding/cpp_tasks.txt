@@ -1,4 +1,4 @@
-# C++ classes, compiler flags, debugging and common error messages, written by hand for Ace.
+# C++ classes, compiler flags, debugging and common error messages, written by hand for Aether.
 # tag: coding.cpp.tasks
 rule of five c++ | five special member functions => If a class manages a resource by hand, it usually needs all five: destructor, copy constructor, copy assignment, move constructor and move assignment.
 rule of zero c++ | no destructor needed c++ => Let members like `std::vector`, `std::string` and `std::unique_ptr` manage resources, so your class needs none of the special functions written by hand.

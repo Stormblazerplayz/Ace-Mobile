@@ -1,4 +1,4 @@
-"""Builds Ace/Resources/scripts.json: Ace's offline library of Lua (Roblox) and C++ scripts.
+"""Builds Aether/Resources/scripts.json: Aether's offline library of Lua (Roblox) and C++ scripts.
 
 Run from the repo root:   python3 tools/build_scripts.py
 Check only (for CI):      python3 tools/build_scripts.py --check
@@ -21,7 +21,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
-OUT = os.path.join(ROOT, "Ace", "Resources", "scripts.json")
+OUT = os.path.join(ROOT, "Aether", "Resources", "scripts.json")
 TAGS = ["title", "category", "kind", "where", "keywords", "about"]
 CATEGORIES = {
     "Lua": {"Obstacles", "Moving parts", "Players", "Pickups and money", "Doors and buttons", "World and effects",
@@ -118,7 +118,7 @@ def main():
     if "--check" in sys.argv:
         old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
         if old != text:
-            sys.exit("Ace/Resources/scripts.json is out of date. Run: python3 tools/build_scripts.py")
+            sys.exit("Aether/Resources/scripts.json is out of date. Run: python3 tools/build_scripts.py")
         print(f"OK: {data['count']} scripts, scripts.json is up to date")
         return
     with open(OUT, "w", encoding="utf-8") as f:

@@ -1,4 +1,4 @@
-# Roblox script errors and debugging, written by hand for Ace.
+# Roblox script errors and debugging, written by hand for Aether.
 # tag: coding.roblox.errors
 attempt to index nil with roblox error | why does it say attempt to index nil | index nil error luau => It means you used a dot or colon on something that is nil, like `player.Character.Humanoid` when Character has not loaded yet. Find which name in the line is nil, then wait for it with WaitForChild or check `if thing then` before using it.
 what does infinite yield possible mean | infinite yield possible on waitforchild | why does waitforchild never finish => WaitForChild has waited over 5 seconds and the child still has not appeared. Usually the name is spelled wrong, the object is in a different place, or it only exists on the server and the client is looking.

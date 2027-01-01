@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates physical geography Q&A for Ace: data/geo/gen_physical_*.txt
+"""Generates physical geography Q&A for Aether: data/geo/gen_physical_*.txt
 
 Rivers, mountains and ranges, lakes, deserts, islands, volcanoes, waterfalls, seas and oceans.
 Source: hand-written table below from general knowledge, checked against standard references.

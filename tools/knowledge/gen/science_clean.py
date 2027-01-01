@@ -2,7 +2,7 @@
 """Tidies data/science/*.txt so it doesn't clash with other areas.
 
 Drops any wording in a science file that is already used (or asks the same thing with the
-same important words) in Ace's older bank or in another area's files. An entry left with
+same important words) in Aether's older bank or in another area's files. An entry left with
 fewer than 2 wordings is dropped and listed, so it can be reworded by hand.
 Science files are processed in a fixed order (generated element, compound and space files
 first), and a later science file also loses wordings that clash with an earlier one.

@@ -16,7 +16,7 @@ Data sources
      name comes from, and what common elements are used for. Disputed or unsure facts
      were left out rather than guessed.
 
-Already in Ace's older bank (so not written here): symbol, atomic number and state at
+Already in Aether's older bank (so not written here): symbol, atomic number and state at
 room temperature for every element.
 
 Run from the repo root:  python3 tools/knowledge/gen/science_elements.py

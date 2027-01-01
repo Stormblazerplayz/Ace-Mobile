@@ -1,7 +1,7 @@
-# Ace's knowledge pack
+# Aether's knowledge pack
 
-Ace (an offline iPad assistant) answers from a built-in bank. This folder holds the sources for the big
-knowledge pack. `tools/knowledge/build_knowledge.py` turns them into the files in `Ace/Resources`.
+Aether (an offline iPad assistant) answers from a built-in bank. This folder holds the sources for the big
+knowledge pack. `tools/knowledge/build_knowledge.py` turns them into the files in `Aether/Resources`.
 
 Who asks: Storm, 12, a solo app and game developer. Storm types or talks casually, all lowercase, often
 short ("whats the capital of peru", "how do i make a part spin in roblox", "why is my pc lagging").
@@ -27,11 +27,11 @@ how do you find the area of a circle | area of a circle formula | how to get a c
 - One entry per real question. Never add the same question twice with different words.
   Different facts about the same thing are different entries ("what do pandas eat", "how long do pandas live").
 - Be useful: what a kid would actually ask for school, coding, fixing their PC, games, cooking and life.
-  No filler like "what is 7 times 8" (Ace has a calculator) or "what day comes after monday".
-- Ace already has math, unit conversion, timers, weather, translation and dates as skills, so skip those.
+  No filler like "what is 7 times 8" (Aether has a calculator) or "what day comes after monday".
+- Aether already has math, unit conversion, timers, weather, translation and dates as skills, so skip those.
 
 Check your files: `python3 tools/knowledge/check_data.py data/<area>`
-It catches format problems and questions that are already in the bank (including Ace's older 3,000).
+It catches format problems and questions that are already in the bank (including Aether's older 3,000).
 
 ## Generated data: `gen/<name>.py`
 
@@ -42,11 +42,11 @@ output. Say where the data came from and its license at the top of the generator
 
 ## Other files
 
-- `recipes/*.json`: `{"recipes": [...]}` in the same shape as `Ace/Resources/recipes.json`.
-- `trivia/*.json`: `{"questions": [...]}` like `Ace/Resources/trivia.json` (4 choices, `answer` is 0 to 3,
+- `recipes/*.json`: `{"recipes": [...]}` in the same shape as `Aether/Resources/recipes.json`.
+- `trivia/*.json`: `{"questions": [...]}` like `Aether/Resources/trivia.json` (4 choices, `answer` is 0 to 3,
   categories: Space, Animals, Science, Earth, Human Body, History, Geography, Sports, Technology, Food).
-- `twenty/*.json`: `{"questions": [...], "things": [...]}` like `Ace/Resources/twenty_questions.json`.
+- `twenty/*.json`: `{"questions": [...], "things": [...]}` like `Aether/Resources/twenty_questions.json`.
   Every thing answers every question with 0, 0.5 or 1.
-- `phrases/*.json`: `{"entries": [...]}` like `Ace/Resources/phrasebook.json` (all 12 languages).
+- `phrases/*.json`: `{"entries": [...]}` like `Aether/Resources/phrasebook.json` (all 12 languages).
 
 Scripts live in `tools/scripts/` (see `tools/build_scripts.py`).

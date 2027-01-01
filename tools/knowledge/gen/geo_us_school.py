@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates US school geography Q&A for Ace: data/geo/gen_us_geo.txt, gen_us_parks.txt, gen_nature_wonders.txt
+"""Generates US school geography Q&A for Aether: data/geo/gen_us_geo.txt, gen_us_parks.txt, gen_nature_wonders.txt
 
   - state flowers and time zones for all 50 states
   - US geography facts for school (regions, borders, territories, superlatives)

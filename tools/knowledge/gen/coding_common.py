@@ -15,7 +15,7 @@ from check_data import keyset, norm, parse_txt  # noqa: E402
 def existing(own_output):
     """Returns (normalized wordings, keysets) used in qa_bank.json and every data file except own_output."""
     words, keys = set(), set()
-    bank = os.path.join(ROOT, "Ace", "Resources", "qa_bank.json")
+    bank = os.path.join(ROOT, "Aether", "Resources", "qa_bank.json")
     if os.path.exists(bank):
         for e in json.load(open(bank, encoding="utf-8"))["entries"]:
             for q in e["q"]:

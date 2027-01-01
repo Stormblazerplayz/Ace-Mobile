@@ -1,4 +1,4 @@
-"""Minecraft Java Edition mobs for Ace's knowledge pack: health, drops, where they spawn, behavior.
+"""Minecraft Java Edition mobs for Aether's knowledge pack: health, drops, where they spawn, behavior.
 
 Mob list checked against PrismarineJS minecraft-data (MIT license), data/pc/1.21.8/entities.json.
 minecraft-data has no health values and its entity loot amounts are rough, so health, drops and

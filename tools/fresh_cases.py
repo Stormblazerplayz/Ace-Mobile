@@ -1,10 +1,10 @@
-"""50 fresh questions Ace has never been tuned on (written Nov 15, 2026, before the
+"""50 fresh questions Aether has never been tuned on (written Nov 15, 2026, before the
 matching and knowledge changes in the same pull request).
 
 Run:  python3 tools/fresh_cases.py
-Writes AceTests/fresh_cases.json, which AceTests/FreshQuestionsTests.swift runs
+Writes AetherTests/fresh_cases.json, which AetherTests/FreshQuestionsTests.swift runs
 against the real brain and prints as "FRESH SCORE". It isn't a pass mark: it's an
-honest check of how Ace does on wordings nobody tuned it for. Don't change the
+honest check of how Aether does on wordings nobody tuned it for. Don't change the
 questions after seeing the score. Write a new set instead.
 """
 import json
@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from smartness_cases import B, S, M, U, BANK, norm  # noqa: E402
 
-OUT = os.path.join(HERE, "..", "AceTests", "fresh_cases.json")
+OUT = os.path.join(HERE, "..", "AetherTests", "fresh_cases.json")
 
 PARAPHRASE = [
     ("why do people yawn so much", B("body.why-do-we-yawn")),
@@ -142,4 +142,4 @@ if __name__ == "__main__":
     with open(OUT, "w") as f:
         json.dump({"format": "ace-smartness/1", "count": len(cases), "cases": cases}, f, indent=1)
         f.write("\n")
-    print(f"Wrote {len(cases)} fresh cases to AceTests/fresh_cases.json")
+    print(f"Wrote {len(cases)} fresh cases to AetherTests/fresh_cases.json")

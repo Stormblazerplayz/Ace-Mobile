@@ -125,7 +125,7 @@
  "timerNoAlerts": {
   "req": [],
   "opt": [],
-  "orig": "Notifications are off, so keep Ace open to see it finish."
+  "orig": "Notifications are off, so keep Aether open to see it finish."
  },
  "alarm": {
   "req": [],
@@ -593,13 +593,13 @@
    "who"
   ],
   "orig": "Yeah? What do you need?",
-  "note": "Said when someone just says Ace's name. {who} is ', Storm' or empty."
+  "note": "Said when someone just says Aether's name. {who} is ', Storm' or empty."
  },
  "modelMissing": {
   "req": [],
   "opt": [],
-  "orig": "LFM3 Omni isn't on this iPad yet, so Normal Ace answered. You can download it in Settings.",
-  "note": "Said once, after Normal Ace answers, when LFM3 Omni is picked as the brain but not downloaded. Must mention LFM3 Omni and Settings."
+  "orig": "LFM3 Omni isn't on this iPad yet, so Normal Aether answered. You can download it in Settings.",
+  "note": "Said once, after Normal Aether answers, when LFM3 Omni is picked as the brain but not downloaded. Must mention LFM3 Omni and Settings."
  },
  "homeOn": {
   "req": [
@@ -711,8 +711,8 @@
  "homeNoAccess": {
   "req": [],
   "opt": [],
-  "orig": "I need Home access first. Turn it on in the Settings app, under Ace.",
-  "note": "Home permission was denied. Must say where: the Settings app, under Ace."
+  "orig": "I need Home access first. Turn it on in the Settings app, under Aether.",
+  "note": "Home permission was denied. Must say where: the Settings app, under Aether."
  },
  "homeNoHome": {
   "req": [],
@@ -732,7 +732,7 @@
   "req": [],
   "opt": [],
   "orig": "For safety, use the Home app for locks, garage doors and alarms.",
-  "note": "Ace won't control locks, garage doors or security systems."
+  "note": "Aether won't control locks, garage doors or security systems."
  },
  "homeConfirm": {
   "req": [
@@ -741,7 +741,7 @@
   ],
   "opt": [],
   "orig": "Should I {action} {device}?",
-  "note": "Asks before acting when Ace isn't sure which device was meant. Must be a yes or no question. {action} is a verb phrase like 'turn on'."
+  "note": "Asks before acting when Aether isn't sure which device was meant. Must be a yes or no question. {action} is a verb phrase like 'turn on'."
  },
  "homeCancelled": {
   "req": [],
@@ -773,7 +773,7 @@
   ],
   "opt": [],
   "orig": "{device} isn't in Apple Home yet. Add it to Apple Home from its own app, then I can control it.",
-  "note": "For brands Ace can't reach directly (like Blueair or SmartHQ). Must mention Apple Home and its own app."
+  "note": "For brands Aether can't reach directly (like Blueair or SmartHQ). Must mention Apple Home and its own app."
  },
  "lanNone": {
   "req": [],
@@ -784,8 +784,8 @@
  "voiceNoPermission": {
   "req": [],
   "opt": [],
-  "orig": "I need the microphone and speech recognition to listen. Turn them on in the Settings app, under Ace.",
-  "note": "Voice permission missing. Must say the Settings app and Ace."
+  "orig": "I need the microphone and speech recognition to listen. Turn them on in the Settings app, under Aether.",
+  "note": "Voice permission missing. Must say the Settings app and Aether."
  },
  "voiceDidntHear": {
   "req": [],
@@ -796,14 +796,14 @@
  "heyAceOn": {
   "req": [],
   "opt": [],
-  "orig": "Okay! Say \"Hey Ace\" any time while I'm open.",
-  "note": "Hands-free wake word turned on. Must include \"Hey Ace\" in double quotes and say it only works while the app is open."
+  "orig": "Okay! Say \"Hey Aether\" any time while I'm open.",
+  "note": "Hands-free wake word turned on. Must include \"Hey Aether\" in double quotes and say it only works while the app is open."
  },
  "heyAceOff": {
   "req": [],
   "opt": [],
-  "orig": "Okay, I stopped listening for \"Hey Ace\".",
-  "note": "Hands-free wake word turned off. Must include \"Hey Ace\" in double quotes."
+  "orig": "Okay, I stopped listening for \"Hey Aether\".",
+  "note": "Hands-free wake word turned off. Must include \"Hey Aether\" in double quotes."
  },
  "focusStart": {
   "req": [
@@ -1090,7 +1090,7 @@
   ],
   "opt": [],
   "orig": "Question {number}: Is it {thing}?",
-  "note": "Ace's guess; {thing} like 'a dog'"
+  "note": "Aether's guess; {thing} like 'a dog'"
  },
  "twentyWin": {
   "req": [
@@ -1105,13 +1105,13 @@
   "req": [],
   "opt": [],
   "orig": "Hmm, not that one. Let me keep going.",
-  "note": "Ace guessed wrong and keeps asking; the next question follows in the same message"
+  "note": "Aether guessed wrong and keeps asking; the next question follows in the same message"
  },
  "twentyLose": {
   "req": [],
   "opt": [],
   "orig": "You win! I'm stumped. What were you thinking of?",
-  "note": "Ace used all 20 questions or ran out of ideas"
+  "note": "Aether used all 20 questions or ran out of ideas"
  },
  "twentyLearned": {
   "req": [
@@ -1268,7 +1268,7 @@
  "shoppingNoAccess": {
   "req": [],
   "opt": [],
-  "orig": "I need to use Reminders for that. You can turn it on in Settings, then Privacy, then Reminders, then Ace.",
+  "orig": "I need to use Reminders for that. You can turn it on in Settings, then Privacy, then Reminders, then Aether.",
   "note": "Reminders permission is off"
  },
  "shoppingListRead": {
@@ -1333,25 +1333,25 @@
   "req": [],
   "opt": [],
   "orig": "Calling now! Talk to me like a phone call.",
-  "note": "A voice call with Ace is starting (the call screen opens). Short and upbeat."
+  "note": "A voice call with Aether is starting (the call screen opens). Short and upbeat."
  },
  "callAlready": {
   "req": [],
   "opt": [],
   "orig": "We're already on a call. Go ahead, I'm listening.",
-  "note": "You asked to start a call but one is already going. Say Ace is listening."
+  "note": "You asked to start a call but one is already going. Say Aether is listening."
  },
  "callNotOn": {
   "req": [],
   "opt": [],
-  "orig": "We're not on a call right now. Say \"call Ace\" to start one.",
-  "note": "You asked to hang up but there's no call. Must include \"call Ace\" in double quotes."
+  "orig": "We're not on a call right now. Say \"call Aether\" to start one.",
+  "note": "You asked to hang up but there's no call. Must include \"call Aether\" in double quotes."
  },
  "callBye": {
   "req": [],
   "opt": [],
   "orig": "Okay, hanging up. Talk soon!",
-  "note": "You asked to hang up a voice call. Ace says bye, then the call ends."
+  "note": "You asked to hang up a voice call. Aether says bye, then the call ends."
  },
  "callHello": {
   "req": [],
@@ -1365,12 +1365,12 @@
   "req": [],
   "opt": [],
   "orig": "Still there? Say something, or I'll hang up in a bit.",
-  "note": "Nobody has talked on the call for a while. Ask if they're there and say Ace will hang up soon."
+  "note": "Nobody has talked on the call for a while. Ask if they're there and say Aether will hang up soon."
  },
  "callQuietBye": {
   "req": [],
   "opt": [],
   "orig": "It got quiet, so I'm hanging up. Call me any time!",
-  "note": "Nobody answered \"still there?\", so Ace ends the call."
+  "note": "Nobody answered \"still there?\", so Aether ends the call."
  }
 }

@@ -1,4 +1,4 @@
-# More Swift: newer language features, testing, SpriteKit games and app how-tos, written by hand for Ace.
+# More Swift: newer language features, testing, SpriteKit games and app how-tos, written by hand for Aether.
 # tag: coding.swift.more
 what is an if expression in swift | if as an expression swift | let x = if swift => Since Swift 5.9, `if` and `switch` can produce a value: `let label = if score > 10 { "High" } else { "Low" }`. Each branch must be a single expression.
 what is a switch expression in swift | switch returns value swift | let x = switch => Since Swift 5.9 you can write `let name = switch dir { case .up: "Up" case .down: "Down" }`, assigning straight from a switch.

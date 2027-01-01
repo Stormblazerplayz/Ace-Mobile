@@ -1,4 +1,4 @@
-# Lua and Luau language basics, written by hand for Ace.
+# Lua and Luau language basics, written by hand for Aether.
 # tag: coding.luau
 luau vs lua | is roblox lua or luau => Luau is Roblox's language, based on Lua 5.1 with extras like type checking, `+=` operators, `continue`, string interpolation and faster speed. Most plain Lua code also works in Luau.
 what is lua used for | who made lua => Lua is a small, fast scripting language made in Brazil in 1993. It is used in games and apps like Roblox (as Luau), World of Warcraft addons, and many game engines.

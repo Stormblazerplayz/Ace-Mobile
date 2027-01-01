@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates map skills, landform words and time zone Q&A for Ace: data/geo/gen_maps.txt, gen_landforms.txt
+"""Generates map skills, landform words and time zone Q&A for Aether: data/geo/gen_maps.txt, gen_landforms.txt
 
 Source: hand-written below from general knowledge (standard school geography), checked against references.
 Run from the repo root:  python3 tools/knowledge/gen/geo_maps.py

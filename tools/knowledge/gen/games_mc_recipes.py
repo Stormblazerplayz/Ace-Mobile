@@ -1,4 +1,4 @@
-"""Minecraft Java Edition crafting recipes for Ace's knowledge pack.
+"""Minecraft Java Edition crafting recipes for Aether's knowledge pack.
 
 Data: PrismarineJS minecraft-data (MIT license), https://github.com/PrismarineJS/minecraft-data
 Files: data/pc/1.21.8/recipes.json and items.json (Java Edition 1.21.8).

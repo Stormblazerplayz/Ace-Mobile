@@ -1,4 +1,4 @@
-"""Pokémon facts for Ace's knowledge pack: types, Pokédex numbers, generations, evolutions and type matchups.
+"""Pokémon facts for Aether's knowledge pack: types, Pokédex numbers, generations, evolutions and type matchups.
 
 Data: PokeAPI (BSD 3-Clause license), https://github.com/PokeAPI/pokeapi, data/v2/csv:
 pokemon_species.csv, pokemon.csv, pokemon_types.csv, types.csv, type_names.csv, type_efficacy.csv,

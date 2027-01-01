@@ -1,4 +1,4 @@
-"""Pokémon height and weight for Ace's knowledge pack.
+"""Pokémon height and weight for Aether's knowledge pack.
 
 Data: PokeAPI (BSD 3-Clause license), https://github.com/PokeAPI/pokeapi, data/v2/csv:
 pokemon.csv (height in decimeters, weight in hectograms, default forms only) and pokemon_species_names.csv.

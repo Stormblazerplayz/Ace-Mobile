@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Checks Ace's built-in Python scripts: they must compile and pass pyflakes (no unused or undefined names).
+# Checks Aether's built-in Python scripts: they must compile and pass pyflakes (no unused or undefined names).
 # Run from the repo root: bash tools/scripts/check_python.sh   (pip install pyflakes first)
 set -uo pipefail
 DIR="tools/scripts/python"

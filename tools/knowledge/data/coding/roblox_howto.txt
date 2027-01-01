@@ -1,4 +1,4 @@
-# Roblox Studio how-tos, written by hand for Ace.
+# Roblox Studio how-tos, written by hand for Aether.
 # tag: coding.roblox.howto
 how do i make a part spin in roblox | make a part rotate forever | spinning part script | how to make something spin roblox studio => Put a Script in the part and rotate it a little every frame: `local part = script.Parent` then `game:GetService("RunService").Heartbeat:Connect(function(dt) part.CFrame = part.CFrame * CFrame.Angles(0, math.rad(90) * dt, 0) end)`. Anchor the part first so it does not fall.
 how do i make a kill brick | make a part that kills you | lava brick script | how to make a part kill players when touched => Put a Script inside the part with `script.Parent.Touched:Connect(function(hit) local h = hit.Parent:FindFirstChildOfClass("Humanoid") if h then h.Health = 0 end end)`. Anchor the part so it stays in place.

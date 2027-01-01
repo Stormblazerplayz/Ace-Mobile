@@ -1,4 +1,4 @@
-"""Runs every games_*.py generator for Ace's knowledge pack, in order.
+"""Runs every games_*.py generator for Aether's knowledge pack, in order.
 
 Generators drop any wording that clashes with the older bank or another file, so run this again after
 editing the hand-written files in data/games. Run from the repo root:

@@ -5,7 +5,7 @@ Source: no outside data. The word list, the common wrong spellings and the memor
 here; the letter-by-letter spellings are produced from the word itself so they can't contain typos.
 
 Run from the repo root:  python3 tools/knowledge/gen/school_spelling.py
-Any wording already used elsewhere in the knowledge pack (or Ace's core bank) is dropped.
+Any wording already used elsewhere in the knowledge pack (or Aether's core bank) is dropped.
 """
 import os
 import sys

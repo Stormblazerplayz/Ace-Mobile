@@ -1,7 +1,7 @@
-"""Shared helpers for the games_*.py generators (Ace knowledge pack, video games area).
+"""Shared helpers for the games_*.py generators (Aether knowledge pack, video games area).
 
 Writes entries in the Q&A text format described in tools/knowledge/README.md and drops any
-wording that would clash with the older bank (Ace/Resources/qa_bank.json) or another file,
+wording that would clash with the older bank (Aether/Resources/qa_bank.json) or another file,
 using the same rules as tools/knowledge/check_data.py. An entry left with fewer than 2
 wordings is dropped.
 """

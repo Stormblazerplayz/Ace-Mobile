@@ -1,4 +1,4 @@
-"""Minecraft Java Edition blocks, items, food, enchantments, effects and biomes for Ace's knowledge pack.
+"""Minecraft Java Edition blocks, items, food, enchantments, effects and biomes for Aether's knowledge pack.
 
 Data: PrismarineJS minecraft-data (MIT license), https://github.com/PrismarineJS/minecraft-data
 Files: data/pc/1.21.8/{blocks,items,foods,enchantments,effects,biomes}.json and data/pc/1.20/blockLoot.json.

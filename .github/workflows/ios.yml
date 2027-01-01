@@ -157,7 +157,7 @@ jobs:
             python3 tools/make_llama_spec.py
             echo "spec=project-llama.yml" >> "$GITHUB_OUTPUT"
             echo "::notice title=LFM3 Omni engine::Built with llama.cpp from $(basename "$ZIP")."
-            # Show the C functions Ace uses, to make build errors easy to fix.
+            # Show the C functions Aether uses, to make build errors easy to fix.
             HDR=$(find Vendor/llama.xcframework -path '*ios-arm64/*' -name 'llama.h' | head -n 1)
             if [ -n "$HDR" ]; then
               grep -nE 'llama_(model_load_from_file|init_from_model|model_get_vocab|tokenize|token_to_piece|chat_apply_template|model_chat_template|batch_get_one|sampler_init_dist|vocab_is_eog)\(' "$HDR" | head -20
@@ -178,35 +178,35 @@ jobs:
           # below signs it with Apple's cloud-managed certificate using the API key,
           # so no certificate or provisioning profile is stored in this repo.
           xcodebuild archive \
-            -project Ace.xcodeproj \
-            -scheme Ace \
+            -project Aether.xcodeproj \
+            -scheme Aether \
             -configuration Release \
             -destination 'generic/platform=iOS' \
-            -archivePath "$RUNNER_TEMP/Ace.xcarchive" \
+            -archivePath "$RUNNER_TEMP/Aether.xcarchive" \
             -derivedDataPath "$RUNNER_TEMP/DerivedData" \
             DEVELOPMENT_TEAM="${TEAM_ID:-}" \
-            ACE_BUNDLE_ID="$BUNDLE_ID" \
+            AETHER_BUNDLE_ID="$BUNDLE_ID" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
             CODE_SIGNING_ALLOWED=NO
 
       - name: Package an unsigned .ipa
         run: |
           set -euo pipefail
-          APP="$RUNNER_TEMP/Ace.xcarchive/Products/Applications/Ace.app"
+          APP="$RUNNER_TEMP/Aether.xcarchive/Products/Applications/Aether.app"
           if [ ! -d "$APP" ]; then
-            echo "::error::Ace.app wasn't found in the archive."
+            echo "::error::Aether.app wasn't found in the archive."
             exit 1
           fi
           mkdir -p "$RUNNER_TEMP/unsigned/Payload"
           cp -R "$APP" "$RUNNER_TEMP/unsigned/Payload/"
-          (cd "$RUNNER_TEMP/unsigned" && zip -qry "Ace-unsigned.ipa" Payload)
-          ls -lh "$RUNNER_TEMP/unsigned/Ace-unsigned.ipa"
+          (cd "$RUNNER_TEMP/unsigned" && zip -qry "Aether-unsigned.ipa" Payload)
+          ls -lh "$RUNNER_TEMP/unsigned/Aether-unsigned.ipa"
 
       - name: Save the unsigned .ipa
         uses: actions/upload-artifact@v4
         with:
-          name: Ace-unsigned-${{ github.run_number }}
-          path: ${{ runner.temp }}/unsigned/Ace-unsigned.ipa
+          name: Aether-unsigned-${{ github.run_number }}
+          path: ${{ runner.temp }}/unsigned/Aether-unsigned.ipa
           if-no-files-found: error
           retention-days: 14
 
@@ -216,15 +216,15 @@ jobs:
           set -euo pipefail
           # The archive is built unsigned, so it has no entitlements yet. Export reads them
           # from the app's signature to make the provisioning profile, so sign it ad hoc
-          # with Config/Ace.entitlements (HomeKit) first. Export then signs it for real.
-          APP="$RUNNER_TEMP/Ace.xcarchive/Products/Applications/Ace.app"
+          # with Config/Aether.entitlements (HomeKit) first. Export then signs it for real.
+          APP="$RUNNER_TEMP/Aether.xcarchive/Products/Applications/Aether.app"
           if [ -d "$APP/Frameworks" ]; then
             find "$APP/Frameworks" -maxdepth 1 \( -name '*.framework' -o -name '*.dylib' \) -print0 | xargs -0 -I{} codesign --force --sign - {}
           fi
           if [ -d "$APP/PlugIns" ]; then
             find "$APP/PlugIns" -maxdepth 1 -name '*.appex' -print0 | xargs -0 -I{} codesign --force --sign - {}
           fi
-          codesign --force --sign - --entitlements Config/Ace.entitlements "$APP"
+          codesign --force --sign - --entitlements Config/Aether.entitlements "$APP"
           echo "Entitlements in the archive:"
           codesign -d --entitlements - "$APP" 2>/dev/null || true
 
@@ -254,7 +254,7 @@ jobs:
           PLIST
           plutil -lint "$RUNNER_TEMP/ExportOptions.plist"
           xcodebuild -exportArchive \
-            -archivePath "$RUNNER_TEMP/Ace.xcarchive" \
+            -archivePath "$RUNNER_TEMP/Aether.xcarchive" \
             -exportPath "$RUNNER_TEMP/export" \
             -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
             -allowProvisioningUpdates \
@@ -272,7 +272,7 @@ jobs:
           CHECK="$RUNNER_TEMP/ipa-check"
           rm -rf "$CHECK" && mkdir -p "$CHECK"
           unzip -q "$IPA_PATH" -d "$CHECK"
-          SIGNED=$(codesign -d --entitlements - "$CHECK/Payload/Ace.app" 2>/dev/null || true)
+          SIGNED=$(codesign -d --entitlements - "$CHECK/Payload/Aether.app" 2>/dev/null || true)
           echo "$SIGNED"
           if ! printf '%s' "$SIGNED" | grep -q "com.apple.developer.homekit"; then
             echo "::error title=HomeKit missing::The signed app has no HomeKit entitlement. Turn on HomeKit for the App ID in the Apple Developer site (Identifiers > $BUNDLE_ID)."
@@ -284,7 +284,7 @@ jobs:
         if: steps.signing.outputs.sign == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: Ace-testflight-${{ github.run_number }}
+          name: Aether-testflight-${{ github.run_number }}
           path: ${{ env.IPA_PATH }}
           if-no-files-found: error
           retention-days: 14
@@ -361,10 +361,10 @@ jobs:
         run: |
           set -o pipefail
           xcodebuild test \
-            -project Ace.xcodeproj \
-            -scheme Ace \
+            -project Aether.xcodeproj \
+            -scheme Aether \
             -destination "id=${{ steps.sim.outputs.dest }}" \
-            -only-testing:AceTests \
+            -only-testing:AetherTests \
             CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$RUNNER_TEMP/test.log"
 
       - name: Show the score
@@ -373,13 +373,13 @@ jobs:
           LOG="$RUNNER_TEMP/test.log"
           [ -f "$LOG" ] || exit 0
           SCORE=$(grep -m1 'SMARTNESS SCORE:' "$LOG" || true)
-          if [ -n "$SCORE" ]; then echo "::notice title=Ace smartness::${SCORE#*SMARTNESS }"; fi
+          if [ -n "$SCORE" ]; then echo "::notice title=Aether smartness::${SCORE#*SMARTNESS }"; fi
           FRESH=$(grep -m1 'FRESH SCORE:' "$LOG" || true)
-          if [ -n "$FRESH" ]; then echo "::notice title=Ace fresh questions::${FRESH#*FRESH }"; fi
+          if [ -n "$FRESH" ]; then echo "::notice title=Aether fresh questions::${FRESH#*FRESH }"; fi
           KNOW=$(grep -m1 'KNOWLEDGE SCORE:' "$LOG" || true)
-          if [ -n "$KNOW" ]; then echo "::notice title=Ace knowledge questions::${KNOW#*KNOWLEDGE }"; fi
+          if [ -n "$KNOW" ]; then echo "::notice title=Aether knowledge questions::${KNOW#*KNOWLEDGE }"; fi
           {
-            echo "## Ace smartness test"
+            echo "## Aether smartness test"
             echo '```'
             grep 'SMARTNESS' "$LOG" | grep -v 'MISS' || echo "No score (the test didn't run)"
             echo '```'

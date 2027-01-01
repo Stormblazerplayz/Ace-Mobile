@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates more world facts Q&A for Ace: data/geo/gen_city_rivers.txt, gen_country_time.txt
+"""Generates more world facts Q&A for Aether: data/geo/gen_city_rivers.txt, gen_country_time.txt
 
   - which river runs through a city
   - which time zone a country uses (as of 2025)

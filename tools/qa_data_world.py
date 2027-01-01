@@ -1,4 +1,4 @@
-"""World data for Ace's Q&A bank: countries, US states and chemical elements.
+"""World data for Aether's Q&A bank: countries, US states and chemical elements.
 
 Every row here is hand-checked. build_qa_bank.py turns each row into several
 questions with paraphrases.

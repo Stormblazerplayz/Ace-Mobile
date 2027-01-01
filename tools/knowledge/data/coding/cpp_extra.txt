@@ -1,4 +1,4 @@
-# Even more C++: Unreal, game code, templates, memory and comparisons, written by hand for Ace.
+# Even more C++: Unreal, game code, templates, memory and comparisons, written by hand for Aether.
 # tag: coding.cpp.more
 what is uclass | uclass macro | unreal uclass => `UCLASS()` above a class tells Unreal's reflection system about it, so the editor, Blueprints and garbage collector can see it. It pairs with `GENERATED_BODY()` inside.
 what is uproperty | uproperty macro | unreal uproperty => `UPROPERTY(EditAnywhere)` above a member lets you see and edit it in the Unreal editor. Other specifiers like BlueprintReadWrite expose it to Blueprints.

@@ -55,7 +55,7 @@ private struct KitchenTimerRow: View {
                     .font(.headline)
                     .foregroundStyle(.white)
                     .lineLimit(1)
-                Text(state.done ? "Time's up!" : "Ace timer")
+                Text(state.done ? "Time's up!" : "Aether timer")
                     .font(.caption)
                     .foregroundStyle(.white.opacity(0.7))
             }

@@ -1,4 +1,4 @@
-# C++ basics, written by hand for Ace.
+# C++ basics, written by hand for Aether.
 # tag: coding.cpp
 what is c++ used for | c plus plus => C++ is a fast compiled language used for games and game engines (like Unreal), operating systems, browsers, robotics and Arduino. It gives you a lot of control over memory and speed.
 who made c++ | when was c++ made | c++ history => Bjarne Stroustrup created C++ at Bell Labs, starting in 1979 as "C with Classes". It was renamed C++ in 1983.

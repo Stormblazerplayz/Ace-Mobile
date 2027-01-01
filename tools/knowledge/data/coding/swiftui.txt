@@ -1,4 +1,4 @@
-# SwiftUI, written by hand for Ace.
+# SwiftUI, written by hand for Aether.
 # tag: coding.swiftui
 swiftui explained | what is swiftui used for => SwiftUI is Apple's framework for building app screens by describing what they should look like in Swift code. It updates the screen for you when your data changes, and works on iPhone, iPad, Mac, Watch, TV and Vision Pro.
 what is a view in swiftui | swiftui view protocol | make a view swiftui => A view is a struct that conforms to View and has a `body` property describing what to show: `struct ContentView: View { var body: some View { Text("Hi") } }`.

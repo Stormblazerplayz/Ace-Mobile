@@ -1,4 +1,4 @@
-# Python language basics, written by hand for Ace.
+# Python language basics, written by hand for Aether.
 # tag: coding.python.basics
 what is python used for | why learn python => Python is a popular programming language known for being easy to read. It is used for scripts, websites, data science, AI, automation, games with pygame, and tools like Storm's PrintPilot.
 who made python | when was python made | why is it called python => Guido van Rossum created Python and released it in 1991. It is named after the comedy group Monty Python, not the snake.

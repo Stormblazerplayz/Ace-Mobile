@@ -1,0 +1,122 @@
+{
+ "builds": [
+  {
+   "build": 61,
+   "date": "2026-12-31",
+   "items": [
+    "This app has a new name: Aether. It used to be called Ace.",
+    "Everything you saved is still here: chats, memories, flashcards, high scores and settings.",
+    "For hands-free, say \"Hey Aether\" now instead of \"Hey Ace\".",
+    "With Siri, say \"Ask Aether\" or \"Call Aether\"."
+   ]
+  },
+  {
+   "build": 60,
+   "date": "2026-11-25",
+   "items": [
+    "Aether apps: tap the grid button at the top to find every new screen below in one place.",
+    "Study cards: learn with flip-and-swipe cards made from Aether's 4,000 trivia questions, in 10 colorful decks.",
+    "Flashcards: make your own decks, or say \"make Spanish flashcards\". Aether brings hard cards back sooner.",
+    "Aether Games: an arcade with tic-tac-toe, hangman, guess the number and rock paper scissors, with your wins and best streak.",
+    "Aether Piano: play with lots of fingers, learn 12 songs with falling notes, and earn stars in lessons. Say \"play piano\".",
+    "Aether Space: see every planet where it really is today, speed up time and tap a planet for its facts. Say \"where is Mars right now\".",
+    "Aether Graphs: a graphing calculator that draws your lines in. Say \"graph y = x squared\".",
+    "Aether Typing: typing lessons from the home row up to whole sentences, with a speedometer and a glowing keyboard.",
+    "Secret codes: hide a message or read one with a code wheel, a Morse lamp or mirror code.",
+    "Converter: change any measurement into another, like metres to feet or cups to millilitres.",
+    "Countdowns: count down to birthdays, trips and the last day of school.",
+    "World clocks: see what time it is around the world, with live skies. It's in the calendar too.",
+    "Sketchbook: draw with your finger or an Apple Pencil.",
+    "Habits: track things you want to do every day and watch the water bubbles fill up.",
+    "Mood journal: write about your day, pick how it went and see your moods on a chart.",
+    "Aether Breathe: a calm breathing break with a glowing orb. Say \"breathe with me\".",
+    "Pick for me: a spin wheel, a coin, dice and team picker for when you can't decide. It's under + too.",
+    "Savings jars: save up for a bike, a game or a gift in coin-filling jars. It's under + too.",
+    "Lists: packing lists, routines and to-dos. It's under + too."
+   ]
+  },
+  {
+   "build": 59,
+   "date": "2026-11-25",
+   "items": [
+    "Aether is bouncier: buttons squish when you press them and boing back, and the header icons jump when you tap them.",
+    "Chat bubbles pop in, yours from the right and Aether's from the left, and the orb hops when Aether replies.",
+    "Settings springs open one section at a time, with springy switches and an orb at the top that smiles when you tap it.",
+    "Turn it off in Settings > Look and feel > Bouncy animations. Reduce Motion in the iPad's Settings keeps everything still."
+   ]
+  },
+  {
+   "build": 58,
+   "date": "2026-11-23",
+   "items": [
+    "Call Aether: tap the phone button, or say \"call Aether\", for a full-screen voice call.",
+    "The orb reacts while Aether listens, thinks and talks, with live captions of both of you.",
+    "Talk over Aether to interrupt, plus Mute, Speaker and a call timer. Say \"hang up\" or \"bye\" to end."
+   ]
+  },
+  {
+   "build": 57,
+   "date": "2026-11-15",
+   "items": [
+    "Small talk gets a reply that fits: \"yo what up\" gets a what's-up line, \"how are you\" gets how Aether is doing, and compliments and \"sorry\" get their own replies.",
+    "Works in Normal and Sassy mode, at every stop of the Sass slider.",
+    "Say \"turn on sassy mode\" or \"turn off sassy mode\" to switch, and it never asks about Apple Home."
+   ]
+  },
+  {
+   "build": 56,
+   "date": "2026-11-15",
+   "items": [
+    "Understands more questions said in your own words, like \"what's a baby frog known as\" or \"how many years can a dog live\".",
+    "Fixes more short typos, like \"eet\" for \"eat\"."
+   ]
+  },
+  {
+   "build": 55,
+   "date": "2026-11-15",
+   "items": [
+    "A much bigger brain: Aether now knows about 60,000 answers, about 20 times more than before.",
+    "About 4,000 trivia questions to play.",
+    "About 1,000 recipes to cook from.",
+    "About 1,100 ready-made scripts and code examples.",
+    "Better at questions it has never seen before, and just as right on the old ones."
+   ]
+  },
+  {
+   "build": 53,
+   "date": "2026-11-15",
+   "items": [
+    "Sass slider: in Settings, under Personality, pick Mild, Spicy or Extra when Sassy mode is on. Extra is the full attitude.",
+    "Mild is a light quip now and then, Spicy is a sassy line on most replies, and Extra is every reply with big eye-rolls.",
+    "The eye-rolls and the sassy voice get bigger the higher the slider goes.",
+    "Chatting like \"roast me\", \"lol\" or \"whatever\" gets a real reply instead of a web search.",
+    "\"Search it\" searches what you asked before, or asks \"Search what?\".",
+    "Goodbyes like \"I'm gonna leave\" or \"gtg\" get a goodbye, and the orb goes to sleep."
+   ]
+  },
+  {
+   "build": 52,
+   "date": "2026-11-15",
+   "items": [
+    "Sassy mode: switch it on in Settings, under Personality, and Aether answers with a LOT of attitude. Still the right answers.",
+    "Sassy Aether has its own set of about 2,000 sassy answers and lines: small talk, jokes, capitals, space, animals, science, math and words.",
+    "Ask the same thing twice in Sassy mode and Aether gets extra sassy about it.",
+    "The orb rolls its eyes and gives side-eye in Sassy mode.",
+    "Sassy voice: Aether says its sassy lines out loud with extra drama, sighs included.",
+    "This What's new card. It shows once after each update, and you can open it again in Settings."
+   ]
+  },
+  {
+   "build": 51,
+   "date": "2026-11-15",
+   "items": [
+    "Right answers for world leaders and capitals, like who leads the UK.",
+    "A full chocolate cake recipe, with a quick mug cake offered as a choice.",
+    "Aether lives in the Dynamic Island, with new thinking animations.",
+    "Aether says hello when you open the app.",
+    "Aether remembers your favorite things and brings them up now and then.",
+    "Mood sounds, and seasonal outfits for the orb."
+   ]
+  }
+ ]
+}

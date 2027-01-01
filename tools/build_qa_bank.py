@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds Ace/Resources/qa_bank.json, Ace V4's question bank.
+"""Builds Aether/Resources/qa_bank.json, Aether V4's question bank.
 
 Run from the repo root:  python3 tools/build_qa_bank.py
 Format is "ace-qa/1" (see docs/qa-format.md). The PC version of Ace V4 uses
@@ -18,7 +18,7 @@ import qa_data_general as G  # noqa: E402
 import qa_data_more as MORE  # noqa: E402
 import qa_variants as V  # noqa: E402
 
-OUT = os.path.join(HERE, "..", "Ace", "Resources", "qa_bank.json")
+OUT = os.path.join(HERE, "..", "Aether", "Resources", "qa_bank.json")
 
 entries = []
 seen_ids = set()

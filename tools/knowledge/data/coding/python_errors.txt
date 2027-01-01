@@ -1,4 +1,4 @@
-# Python errors explained, written by hand for Ace.
+# Python errors explained, written by hand for Aether.
 # tag: coding.python.errors
 what does indexerror mean in python | indexerror list index out of range | python index error => IndexError means you used a position that does not exist, like `items[3]` on a list with 3 items (indexes 0 to 2). Check `len(items)` or loop with `for item in items:` instead.
 what does keyerror mean in python | python keyerror | key error dictionary => KeyError means you asked a dict for a key it does not have, like `ages["Bob"]` when there is no "Bob". Use `ages.get("Bob")` or check `if "Bob" in ages:` first.
