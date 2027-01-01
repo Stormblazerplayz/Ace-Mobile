@@ -26,9 +26,19 @@ jobs:
                       if best is None or k > best[0]: best = (k, d["udid"], d["name"])
           print(best[1]); print(best[2], file=sys.stderr)')
           xcodebuild test -project Aether.xcodeproj -scheme Shots -destination "id=$DEST" -resultBundlePath "$RUNNER_TEMP/r.xcresult" \
-            CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=61 2>&1 | tail -60
+            CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=61 2>&1 | tee "$RUNNER_TEMP/log.txt" | grep -E 'error:|Failure|failed|passed|t = .*(Tap|Type|Find).*' | cut -c1-240
       - if: always()
         run: xcrun xcresulttool export attachments --path "$RUNNER_TEMP/r.xcresult" --output-path "$RUNNER_TEMP/shots"
       - if: always()
-        uses: actions/upload-artifact@v4
-        with: {name: "shots-${{ matrix.device }}", path: "${{ runner.temp }}/shots", retention-days: 1}
+        run: |
+          cd "$RUNNER_TEMP/shots"
+          python3 - <<'PY'
+          import base64, json, subprocess
+          for t in json.load(open("manifest.json")):
+              for a in t["attachments"]:
+                  f, n = a["exportedFileName"], a.get("suggestedHumanReadableName", "x").split("_")[0]
+                  if not f.endswith((".png", ".jpg", ".jpeg", ".heic")): continue
+                  subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "55", "-Z", "900", f, "--out", "s.jpg"], check=True, capture_output=True)
+                  b = base64.b64encode(open("s.jpg", "rb").read()).decode()
+                  for i in range(0, len(b), 3000): print("SHOT", n, b[i:i + 3000])
+          PY
